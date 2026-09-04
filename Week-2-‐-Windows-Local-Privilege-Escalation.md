@@ -51,6 +51,13 @@
 6. Perform the step above before running the script below.
 7. Run WinPEAS and capture the output
 
+***
+<img width="785" height="370" alt="image" src="https://github.com/user-attachments/assets/0fe10478-ad5d-4120-9035-cca5d7399ba9" />
+
+***
+
+
+
 ### Task 1 Deliverables: 
 ***
 <img width="475" height="200" alt="image" src="https://github.com/user-attachments/assets/a872806c-58ac-4b96-9640-1c32abd8e99d" />
