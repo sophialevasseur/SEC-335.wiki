@@ -93,8 +93,26 @@
 
 
 
+### Task 2: Setup Vulnerable VM (25 points)
+**Objective**: Setup insecure settings on Windows 10 VM that allow local privilege escalation.
+
+* Download the winlocalpriv_escalation.zip file from Canvas. Password for the archive is: _password_
+* Unzip the file and open an elevated Powershell prompt, change to the directory of the unzipped file.
+  * Run:
+    * `.\Setup-Lab.ps1 -BenignServicePath “./benign-service/benign-service.exe” -ExploitPayloadPath "exploit-payload/exploit-payload.exe" -LabUser "champuser"`
 
 
+***
+<img width="625" height="113" alt="image" src="https://github.com/user-attachments/assets/908be958-1619-4de2-a0d9-39f6f72024e8" />
+<img width="623" height="80" alt="image" src="https://github.com/user-attachments/assets/e0910063-349e-4c05-a63f-6e40a9843630" />
+
+***
+
+1. Document the bypass method.
+2. Document the 10 vulnerabilities to explain how it elevates privileges. This should explain what specific weakness is being exploited.
+3. Provide links to  resources that show how to exploit the vulnerabilities.
+4. Write a short summary on how to exploit each vulnerability.
+5. Write a short summary on how to fix each vulnerability.
 
 
 
