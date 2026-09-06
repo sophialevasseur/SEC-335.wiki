@@ -9,3 +9,9 @@
     * `Set-MpPreference -DisableRealtimeMonitoring $true`
 4. Run the WinPEAS script via an admin powershell tab
     * 
+
+***
+
+<img width="791" height="122" alt="image" src="https://github.com/user-attachments/assets/084b437c-d22f-4d7e-9f36-ddab22ff174a" />
+
+***
