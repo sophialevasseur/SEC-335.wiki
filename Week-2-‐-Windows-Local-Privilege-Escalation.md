@@ -66,16 +66,19 @@
 
 * Screenshot of WinPEAS banner and initial execution
 ***
+<img width="432" height="326" alt="image" src="https://github.com/user-attachments/assets/8619f7d5-15a4-48b6-8fc9-19e6e0c6c062" />
 
 ***
 
 * Screenshot of the color-coded output summary
 ***
+<img width="725" height="154" alt="image" src="https://github.com/user-attachments/assets/c32ee36a-6711-4036-be79-fff4e625e76f" />
 
 ***
 
 * Output file saved as winpeas_output_[yourname].txt
 ***
+<img width="562" height="307" alt="image" src="https://github.com/user-attachments/assets/c74114a9-2b5a-4aa9-9170-cae5515c029e" />
 
 ***
 
