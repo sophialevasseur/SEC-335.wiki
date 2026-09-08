@@ -56,8 +56,6 @@
 
 ***
 
-
-
 ### Task 1 Deliverables: 
 ***
 <img width="475" height="200" alt="image" src="https://github.com/user-attachments/assets/a872806c-58ac-4b96-9640-1c32abd8e99d" />
