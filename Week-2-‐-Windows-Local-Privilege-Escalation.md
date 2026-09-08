@@ -104,6 +104,9 @@
   * Run:
     * `.\Setup-Lab.ps1 -BenignServicePath “./benign-service/benign-service.exe” -ExploitPayloadPath "exploit-payload/exploit-payload.exe" -LabUser "champuser"`
 
+***
+
+<img width="590" height="462" alt="image" src="https://github.com/user-attachments/assets/d829fe1a-89ca-4b67-86ba-8416f88e36ce" />
 
 ***
 <img width="625" height="113" alt="image" src="https://github.com/user-attachments/assets/908be958-1619-4de2-a0d9-39f6f72024e8" />
