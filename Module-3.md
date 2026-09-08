@@ -1,14 +1,4 @@
 # TOPIC
 
-## Class Activities
-* [-](-)
-* [-](url)
-* [-](url)
-
-## Readings
-* [-](url)
-
 ## Labs & Assignments
-* [text](url)
-* [text](url)
-* [text](url)
+* [Week 3 - Living off the Land](https://github.com/sophialevasseur/SEC-335/wiki/Week-3-%E2%80%90-Living-off-the-Land)
