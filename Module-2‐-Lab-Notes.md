@@ -44,9 +44,9 @@ Run:
 3. [Weak Service Permissions - WeakSvc](https://www.ired.team/offensive-security/privilege-escalation/weak-service-permissions)
 * A low privileged user is allowed to change service configuration and overwrite the binary the service launches when it starts.
 * Write a short summary on how to exploit each vulnerability.
-   * ...
+   * You can use sc config <service> binpath= "<malicious path>" to point the service at an attacker-controlled executable, then restart the service so it runs the malicious binary with the service's privileges.
 * Write a short summary on how to fix each vulnerability.
-   * ...
+   * Restrict the service's security descriptor so only Administrators or system have service/change/config rights, following least-privilege for service ACLs.
 * [Additional Resource](https://github.com/nickvourd/Windows-Local-Privilege-Escalation-Cookbook/blob/master/Notes/WeakServicePermissions.md)
 
 ***
@@ -54,7 +54,7 @@ Run:
 4. [Weak Registry Permissions - RegSvc](https://github.com/nickvourd/Windows-Local-Privilege-Escalation-Cookbook/blob/master/Notes/WeakRegistryPermissions.md#exploitation)
 * Allows an unprivileged user to escalate privileges to _NT AUTHORITY\SYSTEM_ by modifying the service's ImagePath registry key to point to a malicious binary.
 * Write a short summary on how to exploit each vulnerability.
-   * ...
+   * An attacker can modify the ImagePath value to point to a malicious executable, then restart or wait for the service to launch it, achieving privilege escalation.
 * Write a short summary on how to fix each vulnerability.
    * Adjust permissions on registry hives initiated through this mechanism
 
@@ -71,29 +71,27 @@ Run:
 
 6. [Missing Service Binary - MissingBinSvc](https://www.ired.team/offensive-security/privilege-escalation/unquoted-service-paths)
 * Write a short summary on how to exploit each vulnerability.
-   * ...
+   * When a service's binary path contains spaces and isn't wrapped in quotes, so a low-privileged user with write access to one of those parent directories can drop a malicious executable named to match one of those segments and have it run with the service's privileges when the service starts.
 * Write a short summary on how to fix each vulnerability.
-   *  ...
+   *  Wrap the service's binary path in quotation marks.
 
 
 ***
 
 7. [Writable PATH Directory](https://attack.mitre.org/techniques/T1574/007/) 
 * Write a short summary on how to exploit each vulnerability.
-   *  ...
-
+   *  If a directory listed in the system or user PATH environment variable is writable by a low-privileged user, an attacker can place a malicious executable or DLL with the same name as one a privileged process/service will load, so that when that process runs, it loads the attacker's file instead of the legitimate one, running with elevated privileges.
 * Write a short summary on how to fix each vulnerability.
-   *  ...
-
+   *  Ensure all directories in the PATH are writable only by Administrators/SYSTEM, remove unnecessary or non-existent entries from PATH, and have applications load DLLs using fully-qualified paths rather than relying on search order.
 
 ***
 
 8. [Startup Folder Permissions](https://attack.mitre.org/techniques/T1547/001/)
 * Write a short summary on how to exploit each vulnerability.
-   *  ...
+   *  If a low-privileged user has write access to a Startup folder that runs on another user's logon, such as the All Users Startup folder (C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp) — they can drop a malicious executable or shortcut there so it automatically executes with that user's privileges the next time they log in.
 
 * Write a short summary on how to fix each vulnerability.
-   *  ...
+   *  Restrict write access to Startup folders (especially the all-users/common Startup folder) to Administrators/SYSTEM only, and periodically audit their contents for unauthorized entries.
 
 
 ***
@@ -113,7 +111,7 @@ Run:
    *  Attackers can use the netapi32 library and Windows Management Instrumentation (WMI) to create a scheduled task
 
 * Write a short summary on how to fix each vulnerability.
-   *  ...
+   *  Ensure scheduled task binaries and their containing directories are writable only by Administrators/SYSTEM, restrict who can create/modify/delete scheduled tasks, and regularly audit existing tasks for unauthorized or unexpected entries.
 
 
 
