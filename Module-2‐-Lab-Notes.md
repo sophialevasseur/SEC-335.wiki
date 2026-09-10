@@ -184,7 +184,10 @@ Run:
 * *Objective*: Exploit vulnerabilities.
    * Exploit 3 of the 10 vulnerabilities to obtain SYSTEM level privileges using the ‘champuser’ account. Use the resources found from Task #3.
 
-## Vulnerability 1: 
+## Vulnerability 1: AlwaysInstallElevated
+* Ensure that registry keys are set on Windows: 
+   * `Get-ItemProperty "HKLM:\SOFTWARE\Policies\Microsoft\Windows\Installer" -Name AlwaysInstallElevated`
+   * `Get-ItemProperty "HKCU:\SOFTWARE\Policies\Microsoft\Windows\Installer" -Name AlwaysInstallElevated`
 
 
 ## Vulnerability 2: 
