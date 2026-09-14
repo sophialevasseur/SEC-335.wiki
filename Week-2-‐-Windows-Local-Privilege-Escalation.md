@@ -365,6 +365,19 @@ Run:
 
 ***
 
+* Lab Clean-up
+   * On your windows VM cd to the folder with your Clean-Lab executable and run it: 
+
+***
+
+<img width="566" height="129" alt="image" src="https://github.com/user-attachments/assets/053ce4b2-f1d8-42b4-aaf2-63a6428f8ce1" />
+
+***
+<img width="486" height="191" alt="image" src="https://github.com/user-attachments/assets/034d4882-fd18-44b2-87ce-705d9cb42938" />
+
+***
+
+
 
 # Reflection: 
 1. What did you like the most about this assignment?
