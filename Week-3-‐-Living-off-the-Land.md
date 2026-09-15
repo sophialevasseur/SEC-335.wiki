@@ -17,16 +17,17 @@ Read both advisories and extract every LOLBin referenced. Update your Tech Journ
    * The applicable MITRE ATT&CK technique and sub-technique ID (Search for the binary on the Mitre ATT&CK site)
 4. Document at least 12 distinct LOLBins. Prioritize binaries that appear in both advisories.
 
-| # | Binary | Path | Legitimate Purpose | Abuse Method | MITRE ATT&CK ID | MITRE ATT&CK technique | 
+| # | ⭐Binary⭐ | ⭐Path⭐ | ⭐Legitimate Purpose⭐ | ⭐Abuse Method⭐ | ⭐MITRE ATT&CK ID⭐ | ⭐MITRE ATT&CK technique⭐ | 
 | - | - | - | - | - | - | - | 
-| 1️⃣ | `powershell.exe` | C:\Windows\System32 \WindowsPowerShell\v1.0\powershell.exe | "Opens a new instance of the command prompt" | - | - | - | 
-| 2️⃣ | `wmic.exe` | C:\Windows\System32\ntdsutil.exe | WMI command-line interface for system management | - | - | 
+| 1️⃣ | `powershell.exe` | C:\Windows\System32 \WindowsPowerShell\v1.0\powershell.exe | "Opens a new instance of the command prompt" | Queried Windows Security event logs and exported results to .dat files to track logon activity and identify lateral-movement targets | - | - | 
+| 2️⃣ | `wmic.exe` | C:\Windows\System32\ntdsutil.exe | WMI command-line interface for system management. Used to enumerate running processes | - | - | 
+| 3️⃣ | `ntdsutil.exe` | C:\Windows\System32\ntdsutil.exe | AD database maintenance utility | - | - | - | 
 | 4️⃣ | `netsh.exe` | C:\Windows\System32\netsh.exe | Network configuration utility | - | - | -
-| 5️⃣ | `vssadmin.exe` | C:\Windows\System32\vssadmin.exe | Network configuration utility| - | - | - |
-| 6️⃣ | `certutil.exe`  | C:\Windows\System32\certutil.exe | Volume Shadow Copy Service admin tool | - | - | - |
-| 7️⃣ | `reg.exe` | C:\Windows\System32\reg.exe | Certificate Services CLI (manage certs, encode/decode) | - | - | - |
-| 8️⃣ | `netstat.exe` | C:\Windows\System32\netstat.exe | Registry editor CLI | - | - | - |
-| 9️⃣ | `tasklist.exe`  | C:\Windows\System32\tasklist.exe | Displays active TCP/UDP connections and owning PIDs | - | - | - |
-| 1️⃣0️⃣ | `net.exe` | C:\Windows\System32\net.exe | Lists running processes | - | - | - |
-| 1️⃣1️⃣ | `quser.exe` | C:\Windows\System32\quser.exe | Manages user accounts, groups, and network shares | - | - | - |
-| 1️⃣2️⃣ | `whoami.exe` | C:\Windows\System32\whoami.exe | - | - | - | - |
+| 5️⃣ | `vssadmin.exe` | C:\Windows\System32\vssadmin.exe | Volume Shadow Copy Service admin tool | - | - | - |
+| 6️⃣ | `certutil.exe`  | C:\Windows\System32\certutil.exe | Certificate Services CLI, manage certs, encode/decode | - | - | - |
+| 7️⃣ | `reg.exe` | C:\Windows\System32\reg.exe | Registry editor CLI, used for registry querying, including enumerating stored PuTTY session data. | - | - | - |
+| 8️⃣ | `netstat.exe` | C:\Windows\System32\netstat.exe | Displays active TCP/UDP connections and owning PIDs | - | - | - |
+| 9️⃣ | `tasklist.exe`  | C:\Windows\System32\tasklist.exe | Lists running processes | - | - | - |
+| 1️⃣0️⃣ | `net.exe` | C:\Windows\System32\net.exe | Manages user accounts, groups, and network shares | - | - | - |
+| 1️⃣1️⃣ | `quser.exe` | C:\Windows\System32\quser.exe | Displays information about logged-on user sessions | - | - | - |
+| 1️⃣2️⃣ | `whoami.exe` | C:\Windows\System32\whoami.exe | Displays current user/privilege context | - | - | - |
