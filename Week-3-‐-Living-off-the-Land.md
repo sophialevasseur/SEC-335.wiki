@@ -19,7 +19,7 @@ Read both advisories and extract every LOLBin referenced. Update your Tech Journ
 
 | # | Binary | Path | Legitimate Purpose | Abuse Method | MITRE ATT&CK ID | MITRE ATT&CK technique | 
 | - | - | - | - | - | - | - | 
-| 1️⃣ | `powershell.exe` | C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe | "Opens a new instance of the command prompt" | - | - | - | 
+| 1️⃣ | `powershell.exe` | C:\Windows\System32 \WindowsPowerShell\v1.0\powershell.exe | "Opens a new instance of the command prompt" | - | - | - | 
 | 2️⃣ | `wmic.exe` | C:\Windows\System32\ntdsutil.exe | WMI command-line interface for system management | - | - | 
 | 4️⃣ | `netsh.exe` | C:\Windows\System32\netsh.exe | Network configuration utility | - | - | -
 | 5️⃣ | `vssadmin.exe` | C:\Windows\System32\vssadmin.exe | Network configuration utility| - | - | - |
