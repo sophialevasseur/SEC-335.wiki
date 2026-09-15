@@ -25,3 +25,5 @@ Read both advisories and extract every LOLBin referenced. Update your Tech Journ
 | - | - | - | - | - | - | - |
 | - | - | - | - | - | - | - |
 | - | - | - | - | - | - | - |
+| - | - | - | - | - | - | - |
+| - | - | - | - | - | - | - |
