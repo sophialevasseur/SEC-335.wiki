@@ -47,7 +47,7 @@ For each LOLBin you select:
 * The exact command you ran:
    *  `ipconfig /all`
 * a screenshot of YOUR output:
-
+<img width="542" height="431" alt="image" src="https://github.com/user-attachments/assets/ee65cd47-0560-4090-9e52-51db177608ec" />
 
 ***
 
@@ -57,11 +57,15 @@ For each LOLBin you select:
    * ipconfig: **S0100**
    * System Network Configuration Discovery: **T1016**
 
+***
+
+
 ### 2: 🌻`Cmdkey`🌻
 * The exact command you ran:
    *  `cmdkey /list`
 * a screenshot of YOUR output:
 
+<img width="369" height="230" alt="image" src="https://github.com/user-attachments/assets/948d2d1b-d53d-4434-aa6c-98377615a9e7" />
 
 ***
 
@@ -72,11 +76,14 @@ For each LOLBin you select:
    * Windows Credential Manager: **T1555.004**
 * [Source](https://lolbas-project.github.io/lolbas/Binaries/Cmdkey/)
 
+***
+
 ### 3: 🌻`arp`🌻
 * The exact command you ran:
    *  `arp -a`
 * a screenshot of YOUR output:
 
+<img width="372" height="511" alt="image" src="https://github.com/user-attachments/assets/6abe1dca-e630-499f-942f-8ba85bcd8871" />
 
 ***
 
@@ -86,6 +93,8 @@ For each LOLBin you select:
    * ARP cache poisoning: **T1557.002**
    * Adversary-in-the-Middle: **T1557**
    * arp: **S0099**
+
+***
 
 ### 4: 🌻`Psr`🌻
 * The exact command you ran:
@@ -107,6 +116,7 @@ For each LOLBin you select:
    *  `systeminfo`
 2. a screenshot of YOUR output:
 
+<img width="466" height="240" alt="image" src="https://github.com/user-attachments/assets/f39ae764-cf7e-4ddd-bdfe-2034bb2b4626" />
 
 ***
 
@@ -116,12 +126,14 @@ For each LOLBin you select:
     * System Information Discovery: **T1082**
     * Software ID: **S0096** 
 
+***
 
 ### 6: 🌻`tasklist`🌻
 1. The exact command you ran:
    *  `tasklist /v`
 2. a screenshot of YOUR output:
 
+<img width="774" height="232" alt="image" src="https://github.com/user-attachments/assets/00ae6292-d2f9-4cfe-a1d7-9f21c59d4407" />
 
 ***
 
@@ -130,6 +142,8 @@ For each LOLBin you select:
 4. The MITRE ATT&CK technique ID:
     * Process Discovery: **T1057**
     * Software ID: **S0057**
+
+***
 
 ### 7: 🌻`nltest`🌻
 1. The exact command you ran:
