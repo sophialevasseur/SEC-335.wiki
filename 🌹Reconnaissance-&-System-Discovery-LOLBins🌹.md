@@ -58,6 +58,7 @@
    *  `psr.exe /start /output C:\Windows\Temp\file.zip /sc 1 /gui 0`
 * a screenshot of YOUR output:
 
+<img width="572" height="59" alt="image" src="https://github.com/user-attachments/assets/61ddd8fe-4709-43cc-82dc-e57b5fbbe119" />
 
 ***
 
@@ -102,26 +103,25 @@
 
 ***
 
-### 7: 🌻`nltest`🌻
+### 7: 🌻`net.exe`🌻
 1. The exact command you ran:
-   *  
+   * `net user`
 2. a screenshot of YOUR output:
-
+<img width="502" height="163" alt="image" src="https://github.com/user-attachments/assets/6d310106-5d72-42c1-8f5d-8e510345eb03" />
 
 ***
 
 3. An explanation paragraph describing what the output reveals to an attacker (reference specific fields from your output):
-    * The command `nltest` is useful to attackers after they gain access to a systems AD. Once they are in they can use it for reconnaissance, domain enumeration, and identifying trust relationships. 
+    * The command `net.exe` is useful to attackers because it displays user accounts on the system.
 4. The MITRE ATT&CK technique ID:
-    * Domain trust discovery: **T1482**
-    * Software ID: **S0359**
+    * Software ID: **S0039**
 
 
 ### 8: 🌻`gpresult`🌻
 1. The exact command you ran:
    *  `gpresult /r`
 2. a screenshot of YOUR output:
-
+<img width="473" height="91" alt="image" src="https://github.com/user-attachments/assets/c9eca856-8390-4d23-b523-12fd6408c01d" />
 
 ***
 
