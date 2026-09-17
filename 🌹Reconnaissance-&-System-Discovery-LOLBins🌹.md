@@ -1,4 +1,4 @@
-# [🤣LOL🤣](https://github.com/sophialevasseur/SEC-335/wiki/Week-3-%E2%80%90-Living-off-the-Land)
+## [Main DOC😱](https://github.com/sophialevasseur/SEC-335/wiki/Week-3-%E2%80%90-Living-off-the-Land)
 
 ### 1: 🌻`ipconfig`🌻
 * The exact command you ran:
