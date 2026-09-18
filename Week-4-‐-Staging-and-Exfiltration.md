@@ -81,3 +81,22 @@ After completing all enumeration commands, compress all output files into one ar
 <img width="473" height="127" alt="image" src="https://github.com/user-attachments/assets/c95e6d47-b1a9-484b-a93c-2c6b1116fcf6" />
 
 ***
+
+# Task 2: Exfiltration via C2 Channel 
+### ⭐Objective⭐ 
+Establish a reverse shell and exfiltrate the compressed archives to your C2 server.
+
+[Task 2](url)
+
+# Part A: Reverse Shell Setup 
+
+1. Generate a Meterpreter payload for your Windows VM and don’t use port 4444.
+2. Start a listener on your Kali/C2 server:
+3. Run the payload on your Windows VM and verify you get a Meterpreter session
+
+# Part B: File Exfiltration 
+
+1. Read the Meterpreter documentation on exfiltration commands
+2. Use the download command to transfer each archive from C:\temp\ to your c2 server.
+3. Verify each file transferred completely to your c2.
+
