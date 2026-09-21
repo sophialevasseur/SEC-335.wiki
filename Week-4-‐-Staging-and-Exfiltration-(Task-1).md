@@ -1,5 +1,8 @@
 ## [Main Doc😱](https://github.com/sophialevasseur/SEC-335/wiki/Week-4-%E2%80%90-Staging-and-Exfiltration)
 
+<img width="473" height="127" alt="image" src="https://github.com/user-attachments/assets/c95e6d47-b1a9-484b-a93c-2c6b1116fcf6" />
+
+***
 # Commands 
 | # | Description| Command |
 | -- | -- | -- |
