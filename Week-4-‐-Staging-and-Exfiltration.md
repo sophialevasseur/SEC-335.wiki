@@ -53,21 +53,7 @@ Use LOLBins to enumerate host information. Save the output of each command to a 
 
 Find the native Windows command to run the commands below, some are likely from the LOLBins assignment. Run each command as the champuser account. Redirect output to files in C:\temp\ (create this folder if it doesn’t exist.). Save all the commands to a script (.bat or Powershell, your choice).
 
-
-|# | Description|
-| -- | -- |
-| 1 | Current user, groups, and privileges
-| 2 | Running processes
-| 3 | Open network sockets and connections
-| 4 | Running services
-| 5 | All local user accounts
-| 6 | All local groups
-| 7 | Users in the Administrators group
-| 8 | Network configuration (IP, gateway, DNS)
-| 9 | Firewall policies
-| 10 | ARP table
-| 11 | SMB sessions
-| 12 | System information
+## [Task 1](https://github.com/sophialevasseur/SEC-335/wiki/Week-4-%E2%80%90-Staging-and-Exfiltration-(Task-1))
 
 ### Additional Research:
 * Research and document 5 additional LOLBin commands useful for host enumeration. For each, provide:
