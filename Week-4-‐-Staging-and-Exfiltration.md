@@ -1,6 +1,17 @@
 ## [Module 4](https://github.com/sophialevasseur/SEC-335/wiki/Module-4)
 
-### Learning Objectives
+Emoji Header Guide: 
+| Emoji | Header | 
+| -- | -- | 
+| 🌲 | H1 | 
+| 🌹 | H2 | 
+| ⚡ | H3 | 
+| ⭐ | Objectives | 
+| 📜 | Prelab instructions |
+| 
+
+
+### 📜Learning Objectives📜
 * After completing this assignment, you will be able to:
 
    1. Use Living Off the Land Binaries (LOLBins) to enumerate host information and collect data
@@ -10,7 +21,7 @@
    5. Exfiltrate data using non-standard protocols (ICMP, DNS, SMTP) to evade detection
    6. Document each technique with screenshots and explain its value to an attacker
 
-## Background
+## 📜Background📜
 ### Enumeration
 Enumeration is the phase where an attacker maps out a compromised host. Before exfiltrating data, you need to know what is on the target: running processes, network connections, user accounts, group memberships, firewall rules, and system configuration. This information tells you what data is worth stealing and how to move laterally or how to enumerate privileges - if that is their goal.
 
@@ -47,7 +58,7 @@ Prerequisites
    5. Read how to decompress each of the compressed file types you create
 <img width="474" height="79" alt="image" src="https://github.com/user-attachments/assets/b73563a2-6a18-4e80-ad66-fd028552e70b" />
 
-# Task 1: Enumeration 
+# 🌲Task 1: Enumeration🌲
 ### Objective 
 Use LOLBins to enumerate host information. Save the output of each command to a separate file.
 
@@ -68,7 +79,7 @@ After completing all enumeration commands, compress all output files into one ar
 
 ***
 
-# Task 2: Exfiltration via C2 Channel 
+# 🌲Task 2: Exfiltration via C2 Channel🌲
 ### ⭐Objective⭐ 
 Establish a reverse shell and exfiltrate the compressed archives to your C2 server.
 
