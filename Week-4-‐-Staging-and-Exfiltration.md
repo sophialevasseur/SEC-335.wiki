@@ -73,18 +73,6 @@ Establish a reverse shell and exfiltrate the compressed archives to your C2 serv
 
 ## [Task 2](https://github.com/sophialevasseur/SEC-335/wiki/Week-4-%E2%80%90-Staging-and-Exfiltration-(Task-2))
 
-### Part A: Reverse Shell Setup 
-
-1. Generate a Meterpreter payload for your Windows VM and don’t use port 4444.
-2. Start a listener on your Kali/C2 server:
-3. Run the payload on your Windows VM and verify you get a Meterpreter session
-
-### Part B: File Exfiltration 
-
-1. Read the Meterpreter documentation on exfiltration commands
-2. Use the download command to transfer each archive from C:\temp\ to your c2 server.
-3. Verify each file transferred completely to your c2.
-
 
 # 🌲Task 3: Archive Decompression and Verification🌲
 ### ⭐Objective⭐
