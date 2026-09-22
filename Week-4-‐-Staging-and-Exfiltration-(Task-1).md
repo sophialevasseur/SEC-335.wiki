@@ -3,7 +3,7 @@
 <img width="473" height="127" alt="image" src="https://github.com/user-attachments/assets/c95e6d47-b1a9-484b-a93c-2c6b1116fcf6" />
 
 ***
-# Commands 
+# 🌲Enumeration LOLBins🌲
 | # | Description| Command |
 | -- | -- | -- |
 | 1 | Current user, groups, and privileges | `whoami /all` |
@@ -34,8 +34,12 @@
 
 ***
 
-
-# 5 Additional LOLBins: 
+# 🌲Additional Research🌲
+* Research and document 5 additional LOLBin commands useful for host enumeration. For each, provide:
+   * The command and its flags
+   * What information it gathers
+   * Why an attacker would want that information
+ 
 | # | LOLBin | Command| Description | Attacker Desire | 
 | -- | -- | -- | -- | -- |
 | 1 | where.exe | `where.exe notepad` | Looks for all text files on the system | An attacker could search for sensitive files like passwords, configs, or keys |
