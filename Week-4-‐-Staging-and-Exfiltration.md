@@ -62,19 +62,10 @@ Prerequisites
 ### ⭐Objective⭐
 Use LOLBins to enumerate host information. Save the output of each command to a separate file.
 
-Find the native Windows command to run the commands below, some are likely from the LOLBins assignment. Run each command as the champuser account. Redirect output to files in C:\temp\ (create this folder if it doesn’t exist.). Save all the commands to a script (.bat or Powershell, your choice).
-
-## [Task 1](https://github.com/sophialevasseur/SEC-335/wiki/Week-4-%E2%80%90-Staging-and-Exfiltration-(Task-1))
-
-### Additional Research:
-* Research and document 5 additional LOLBin commands useful for host enumeration. For each, provide:
-   * The command and its flags
-   * What information it gathers
-   * Why an attacker would want that information
-
-### Compression:
+### 🌞Compression🌞
 After completing all enumeration commands, compress all output files into one archive using each of these compression tools from the “Lab Environment Setup.”
 
+## [Task 1](https://github.com/sophialevasseur/SEC-335/wiki/Week-4-%E2%80%90-Staging-and-Exfiltration-(Task-1))
 
 # 🌲Task 2: Exfiltration via C2 Channel🌲
 ### ⭐Objective⭐ 
