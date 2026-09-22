@@ -3,6 +3,9 @@
 <img width="473" height="127" alt="image" src="https://github.com/user-attachments/assets/c95e6d47-b1a9-484b-a93c-2c6b1116fcf6" />
 
 ***
+### 🌞Compression🌞
+After completing all enumeration commands, compress all output files into one archive using each of these compression tools from the “Lab Environment Setup.”
+
 # 🌲Enumeration LOLBins🌲
 Find the native Windows command to run the commands below, some are likely from the LOLBins assignment. Run each command as the champuser account. Redirect output to files in C:\temp\ (create this folder if it doesn’t exist.). Save all the commands to a script (.bat or Powershell, your choice).
 
