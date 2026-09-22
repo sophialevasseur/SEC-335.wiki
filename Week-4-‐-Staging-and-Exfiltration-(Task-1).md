@@ -64,3 +64,27 @@
 **Because AD is not installed on the VMs, my command came back with an error response, but it would typically show users on the domain and is crucial information for attackers.**
 <img width="687" height="152" alt="image" src="https://github.com/user-attachments/assets/f545876d-e714-4dfa-95a5-da9f0fcfa685" />
 
+# 🌲Compressing & Archiving🌲 
+### ⚡Create your file path⚡  
+* `mkdir C:\temp\archives`
+<img width="396" height="100" alt="image" src="https://github.com/user-attachments/assets/2b8556bf-de73-4b2d-94fe-021e2d465edd" />
+
+
+### ⚡Download your 7zip/tar⚡
+* **7-zip**
+   * `"C:\Program Files\7-zip\7z.exe" a -tzip C:\temp\archives\enum_out_7z.zip C:\temp\*.txt`
+* **Tar**
+   * `tar -czvf C:\temp\archives\enum_out.tar.gz -C C:\temp *.txt`
+<img width="820" height="272" alt="image" src="https://github.com/user-attachments/assets/c7e0bf41-69ab-4f4c-a480-b389c3ca5e40" />
+<img width="609" height="243" alt="image" src="https://github.com/user-attachments/assets/aa33bdb1-f2b1-473a-85f9-0e512cefc4ac" />
+
+### ⚡Compress and Archive!⚡
+* Switch to Windows PowerShell ISE and run this
+   * `Compress-Archive -Path C:\temp\*.txt -DestinationPath C:\temp\archives\enum_out_pscompress.zip`
+<img width="839" height="176" alt="image" src="https://github.com/user-attachments/assets/68fdcd2b-c2f2-4ffa-a364-375748246fe6" />
+
+* Compress all the files into a .ddf file and save as enum.ddf
+   * [enum.ddf](https://github.com/sophialevasseur/SEC-335/blob/main/Week%204/enum.ddf)
+
+* Run the ddf file with this command
+   * `makecab /f C:\temp\enum.ddf`
