@@ -19,14 +19,14 @@
 | 11 | SMB sessions | `net session` |
 | 12 | System information | `systeminfo` |
 
-## [enumerate.ps1](https://github.com/sophialevasseur/SEC-335/blob/main/Week%204/enumerate.ps1)
+## [🫶Enumerate.ps1🫶](https://github.com/sophialevasseur/SEC-335/blob/main/Week%204/enumerate.ps1)
 
-# Additional Research: 
-| # | Description| Command |
-| -- | -- | -- |
-| 1 | -- | -- |
-| 2 | -- | -- |
-| 3 | -- | -- |
-| 4 | -- | -- |
-| 5 | -- | -- |
+# 5 Additional LOLBins: 
+| # | LOLBin | Command| Description | Attacker Desire | 
+| -- | -- | -- | -- | -- |
+| 1 | where.exe | `where /r C:\ *.txt` | Looks for all text files on the system | An attacker could search for sensitive files like passwords, configs, or keys |
+| 2 | reg.exe | `reg query HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run` | Queries startup registry keys revealing persistence mechanisms | Querying startup registry keys shows an attacker what persistence mechanisms already exist |
+| 3 | nslookup.exe | `nslookup google.com` | DNS resolution info revealing DNS server being used | Reveals the internal DNS server being used |
+| 4 | wmic.exe | `wmic os get caption,version,buildnumber` | Queries OS information through WMI | Can be run remotely against other machines making it powerful for lateral movement |
+| 5 | dsquery.exe | `dsquery user` | Queries Active Directory for all users and groups | Attacker can identify high value targets like Domain Admins |
 
