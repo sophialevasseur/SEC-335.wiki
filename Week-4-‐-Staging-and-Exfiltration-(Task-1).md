@@ -19,6 +19,8 @@
 | 11 | SMB sessions | `net session` |
 | 12 | System information | `systeminfo` |
 
+## [enumerate.ps1](https://github.com/sophialevasseur/SEC-335/blob/main/Week%204/enumerate.ps1)
+
 # Additional Research: 
 | # | Description| Command |
 | -- | -- | -- |
