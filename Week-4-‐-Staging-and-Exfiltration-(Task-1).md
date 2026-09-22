@@ -20,13 +20,43 @@
 | 12 | System information | `systeminfo` |
 
 ## [🫶Enumerate.ps1🫶](https://github.com/sophialevasseur/SEC-335/blob/main/Week%204/enumerate.ps1)
+<img width="461" height="353" alt="image" src="https://github.com/user-attachments/assets/03e310cf-b7e7-420f-a1dc-58663eee4118" />
+
+***
+### 🔨Troubleshoot🔨
+* If PowerShell scripts are blocked on your machine, run this command to enable: 
+   * `Set-ExecutionPolicy RemoteSigned`
+<img width="377" height="179" alt="image" src="https://github.com/user-attachments/assets/5095b6ab-82f4-4b17-aabf-6b0112d056ac" />
+
+***
+* Your script should run smoothly from there!
+<img width="573" height="291" alt="image" src="https://github.com/user-attachments/assets/4bf2a918-13ae-4ceb-8952-1f1916bfba14" />
+
+***
+
 
 # 5 Additional LOLBins: 
 | # | LOLBin | Command| Description | Attacker Desire | 
 | -- | -- | -- | -- | -- |
-| 1 | where.exe | `where /r C:\ *.txt` | Looks for all text files on the system | An attacker could search for sensitive files like passwords, configs, or keys |
+| 1 | where.exe | `where.exe notepad` | Looks for all text files on the system | An attacker could search for sensitive files like passwords, configs, or keys |
 | 2 | reg.exe | `reg query HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run` | Queries startup registry keys revealing persistence mechanisms | Querying startup registry keys shows an attacker what persistence mechanisms already exist |
 | 3 | nslookup.exe | `nslookup google.com` | DNS resolution info revealing DNS server being used | Reveals the internal DNS server being used |
 | 4 | wmic.exe | `wmic os get caption,version,buildnumber` | Queries OS information through WMI | Can be run remotely against other machines making it powerful for lateral movement |
 | 5 | dsquery.exe | `dsquery user` | Queries Active Directory for all users and groups | Attacker can identify high value targets like Domain Admins |
+
+### ⚡where.exe⚡
+<img width="278" height="92" alt="image" src="https://github.com/user-attachments/assets/23d1da92-9764-46c3-9011-9d3d6037c568" />
+
+### ⚡reg.exe⚡
+<img width="594" height="188" alt="image" src="https://github.com/user-attachments/assets/111c440a-7745-423e-916b-2a2a9f9fcc3d" />
+
+### ⚡nslookup.exe⚡
+<img width="556" height="256" alt="image" src="https://github.com/user-attachments/assets/1f40b522-05cb-4ecc-be85-56c79f148447" />
+
+### ⚡wmic.exe⚡
+<img width="406" height="107" alt="image" src="https://github.com/user-attachments/assets/1eddc215-9fa8-43a5-a707-3d124e247bfe" />
+
+### ⚡dsquery.exe⚡
+**Because AD is not installed on the VMs, my command came back with an error response, but it would typically show users on the domain and is crucial information for attackers.**
+<img width="687" height="152" alt="image" src="https://github.com/user-attachments/assets/f545876d-e714-4dfa-95a5-da9f0fcfa685" />
 
