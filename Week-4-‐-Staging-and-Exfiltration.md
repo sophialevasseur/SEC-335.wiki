@@ -1,16 +1,5 @@
 ## [Module 4](https://github.com/sophialevasseur/SEC-335/wiki/Module-4)
 
-Emoji Header Guide: 
-| Emoji | Header | 
-| -- | -- | 
-| 🌲 | H1 | 
-| 🌹 | H2 | 
-| ⚡ | H3 | 
-| ⭐ | Objectives | 
-| 📜 | Prelab instructions |
-| 
-
-
 ### 📜Learning Objectives📜
 * After completing this assignment, you will be able to:
 
