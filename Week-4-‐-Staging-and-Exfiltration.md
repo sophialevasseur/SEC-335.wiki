@@ -75,9 +75,6 @@ Find the native Windows command to run the commands below, some are likely from 
 ### Compression:
 After completing all enumeration commands, compress all output files into one archive using each of these compression tools from the “Lab Environment Setup.”
 
-<img width="473" height="127" alt="image" src="https://github.com/user-attachments/assets/c95e6d47-b1a9-484b-a93c-2c6b1116fcf6" />
-
-***
 
 # 🌲Task 2: Exfiltration via C2 Channel🌲
 ### ⭐Objective⭐ 
