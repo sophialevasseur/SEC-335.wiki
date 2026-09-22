@@ -3,8 +3,6 @@
 <img width="473" height="127" alt="image" src="https://github.com/user-attachments/assets/c95e6d47-b1a9-484b-a93c-2c6b1116fcf6" />
 
 ***
-### 🌞Compression🌞
-After completing all enumeration commands, compress all output files into one archive using each of these compression tools from the “Lab Environment Setup.”
 
 # 🌲Enumeration LOLBins🌲
 Find the native Windows command to run the commands below, some are likely from the LOLBins assignment. Run each command as the champuser account. Redirect output to files in C:\temp\ (create this folder if it doesn’t exist.). Save all the commands to a script (.bat or Powershell, your choice).
@@ -69,7 +67,10 @@ Find the native Windows command to run the commands below, some are likely from 
 **Because AD is not installed on the VMs, my command came back with an error response, but it would typically show users on the domain and is crucial information for attackers.**
 <img width="687" height="152" alt="image" src="https://github.com/user-attachments/assets/f545876d-e714-4dfa-95a5-da9f0fcfa685" />
 
-# 🌲Compressing & Archiving🌲 
+# 🌲Compressing & Archiving🌲
+## 🌞Compression🌞
+After completing all enumeration commands, compress all output files into one archive using each of these compression tools from the “Lab Environment Setup.” 
+
 ### ⚡Create your file path⚡  
 * `mkdir C:\temp\archives`
 <img width="396" height="100" alt="image" src="https://github.com/user-attachments/assets/2b8556bf-de73-4b2d-94fe-021e2d465edd" />
