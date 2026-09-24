@@ -91,3 +91,4 @@ Standard exfiltration over HTTP or Meterpreter's download channel can be detecte
 * [Invisible Data Exfiltration Paths](https://www.threatngsecurity.com/glossary/invisible-data-exfiltration-paths)
 * [What is DNS Data Exfiltration](https://www.akamai.com/glossary/what-is-dns-data-exfiltration)
 * [DNS Tunneling In Action](https://www.youtube.com/watch?v=XKYFbwdka5U)
+* [Command and Control – DNS](https://pentestlab.blog/tag/dnscat2/)
