@@ -58,6 +58,7 @@ Standard exfiltration over HTTP or Meterpreter's download channel can be detecte
 
 ### Troubleshooting🔨 
 * Windows dns2cat was corrupt so we are going to use the docker version:
+* KALI VM: 
    * `sudo apt update`
    * `sudo apt install docker.io`
    * `sudo docker run --rm -ti --privileged -p 53:53/udp -e DOMAIN_NAME="your_domain_name" --name dnscat2 arno0x0x/dnscat2`
