@@ -58,27 +58,27 @@ Use your Windows 10 VM on Proxmox. You need standard user (champuser) and admini
 * ⭐Objective⭐
    * Create a malicious macro in Microsoft Word that downloads and executes a payload, demonstrating the technique threat actors use in phishing campaigns.
 
-### [Task 1](url)
+### [Task 1](https://github.com/sophialevasseur/SEC-335/wiki/Week-5-%E2%80%90-Initial-Access-and-Execution-(Task-1))
 
 ## 🌹Task 2: Backdoor an Executable (25 points)🌹
 * ⭐Objective⭐
    * Add a backdoor to a legitimate Windows program that you’d use on a day-to-day basis , demonstrating how supply chain attacks and trojanized software can be used to maintain covert access.
 
-### [Task 2](url)
+### [Task 2](https://github.com/sophialevasseur/SEC-335/wiki/Week-5-%E2%80%90-Initial-Access-and-Execution-(Task-2))
 
 ## 🌹Task 3: Credential-Based Lateral Movement with PSExec (25 points)🌹
 * ⭐Objective⭐
    * Use stolen credentials with Metasploit's PSExec module to gain remote access to the target system and enumerate it using Meterpreter.
 
 
-### [Task 3](url)
+### [Task 3](https://github.com/sophialevasseur/SEC-335/wiki/Week-5-%E2%80%90-Initial-Access-and-Execution-(Task-3))
 
 ## 🌹Task 4: RDP as Initial Access (25 points)🌹
 * ⭐Objective⭐
    * Enable Remote Desktop Protocol on the target system and establish a graphical remote session using compromised credentials, demonstrating how attackers use RDP for hands-on-keyboard access and lateral movement.
 
 
-### [Task 4](url)
+### [Task 4](https://github.com/sophialevasseur/SEC-335/wiki/Week-5-%E2%80%90-Initial-Access-and-Execution-(Task-4))
 
 
 
