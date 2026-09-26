@@ -1,14 +1,4 @@
 # TOPIC
 
-## Class Activities
-* [-](-)
-* [-](url)
-* [-](url)
-
-## Readings
-* [-](url)
-
 ## Labs & Assignments
-* [text](url)
-* [text](url)
-* [text](url)
+* [Week 5 ‐ Initial Access and Execution](https://github.com/sophialevasseur/SEC-335/wiki/Week-5-%E2%80%90-Initial-Access-and-Execution)
