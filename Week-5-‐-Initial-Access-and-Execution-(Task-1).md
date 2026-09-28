@@ -32,7 +32,10 @@
 1. Why is the "AutoOpen" macro name significant? 
    * The AutoOpen macro name is significant because it automatically runs after you open a document. 
 2. What defensive measures can organizations implement to block macro-based attacks?
-   * Defensive measures used to block
+   * Deactivating default macros that are not needed
+   * Make sure that users can't re-enable macros that were manually turned off
+   * Macro privileges
+   * Ensure macros can't contain sensitive information
 
 # Resources: 
 * [Word Macros: The Risk](https://makeofficework.com/word_macros_the_risk.htm)
