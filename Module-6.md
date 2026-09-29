@@ -1,14 +1,4 @@
 # TOPIC
 
-## Class Activities
-* [-](-)
-* [-](url)
-* [-](url)
-
-## Readings
-* [-](url)
-
 ## Labs & Assignments
-* [text](url)
-* [text](url)
-* [text](url)
+* [Post‐Exploitation and Local Privilege Escalation Operations](https://github.com/sophialevasseur/SEC-335/wiki/Post%E2%80%90Exploitation-and-Local-Privilege-Escalation-Operations)
