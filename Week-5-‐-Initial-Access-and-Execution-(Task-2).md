@@ -26,6 +26,9 @@
 
 ### ❓Questions to Answer❓
 1. Why is it difficult for antivirus software to detect backdoored executables? 
+   * 
 2. How could an attacker distribute a backdoored executable at scale?
+   * 
 3. What is the risk of using unsigned or unverified software from third-party sources?
+   * 
 
