@@ -4,6 +4,11 @@
 
 # 🌲Steps🌲
 1. Download several legitimate Windows executables you would use regularly (e.g., PuTTY, WinSCP, or apps from PortableApps.com)
+   * Download PuTTy 
+
+
+
+
 2. Locate a resource on backdooring EXE files with msfvenom to understand the technique
 3. Use msfvenom to embed a Meterpreter payload into the executable
 4. Set up your Metasploit listener to receive the connection
