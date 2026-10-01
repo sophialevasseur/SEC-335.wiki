@@ -38,11 +38,10 @@
 
 <img width="683" height="504" alt="image" src="https://github.com/user-attachments/assets/b872a044-bc49-46da-abd9-ebd81b4186b3" />
 
-***
-
-<img width="413" height="158" alt="image" src="https://github.com/user-attachments/assets/99b58da6-fd44-4af5-9ac0-423508dc7b3b" />
 
 8. Kill the Metasploit session and restart the listener for subsequent tasks
+  * `sessions -k 1`
+<img width="424" height="111" alt="image" src="https://github.com/user-attachments/assets/f03b848b-28ba-42c3-877c-5f9c5b4fffc4" />
 
 
 9. Launcher.exe in the documents folder on windows:
