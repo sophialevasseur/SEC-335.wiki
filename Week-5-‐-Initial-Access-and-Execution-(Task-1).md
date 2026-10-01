@@ -45,7 +45,6 @@
 8. Kill the Metasploit session and restart the listener for subsequent tasks
 
 
-***
 9. Launcher.exe in the documents folder on windows:
 <img width="510" height="225" alt="image" src="https://github.com/user-attachments/assets/0616c32a-888f-4fb0-a75d-19ce977e0a0f" />
 
