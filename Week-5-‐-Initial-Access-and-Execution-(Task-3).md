@@ -7,6 +7,11 @@
 1. Ensure you have valid champuser credentials for the Windows 10 VM
 2. Configure the Windows 10 VM to allow PSExec by adding the required registry key:
    * `REG ADD HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\system /v LocalAccountTokenFilterPolicy /t REG_DWORD /d 1 /f`
+<img width="525" height="77" alt="image" src="https://github.com/user-attachments/assets/f5c71ecd-6bcb-44d7-ab16-c2f25f90d1ca" />
+
+***
+
+
 3. Disable the Windows Firewall on the target VM for this lab exercise
 
 # 🌲Steps🌲
