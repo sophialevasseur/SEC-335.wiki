@@ -46,18 +46,17 @@
    3. an explanation paragraph describing what the output reveals to an attacker
    4. the MITRE ATT&CK technique ID. Also submit: a video of the PSExec module execution establishing the session, and a video of the screenshare module showing the Windows 10 desktop. 
 
-| Enumeration command | What it reveals to an attacker | MITRE ATT&CK technique ID |
-| - | - | - | 
-| `ipconfig` | - | T1016 | 
-| `sysinfo` | - | T1082 | 
-| `ps` | - | T1059.001 | 
-| `netstat -an` | - | T1049 | 
-| `whoami` | - | T1033 | 
-| - | - | - | 
-| - | - | - | 
-| - | - | - | 
-| - | - | - | 
-
+| Enumeration LOLBIN | Command Executed| What it reveals to an attacker | MITRE ATT&CK technique ID |
+| - | - | - | - |
+| ipconfig | - | - | T1016 | 
+| sysinfo | - | - | T1082 | 
+| ps | - | - | T1059.001 | 
+| netstat | `netstat -an` | - | T1049 | 
+| whoami | - | - | T1033 | 
+| tasklist | - | - | T1057 | 
+| net | - | - | T1087 |
+| arp | - | - | T1557.002 |
+| route | - | - | T1016 |
 
 ### ❓Questions❓ 
 1. Why would you use reverse_https instead of reverse_tcp? 
