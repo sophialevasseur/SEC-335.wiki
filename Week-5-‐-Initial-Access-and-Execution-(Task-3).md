@@ -53,17 +53,17 @@
    3. an explanation paragraph describing what the output reveals to an attacker
    4. the MITRE ATT&CK technique ID. Also submit: a video of the PSExec module execution establishing the session, and a video of the screenshare module showing the Windows 10 desktop. 
 
-| Enumeration LOLBIN | Command Executed| What it reveals to an attacker | MITRE ATT&CK technique ID |
+| Enumeration LOLBIN | Command Executed| What it reveals to an attacker. | MITRE ATT&CK technique ID |
 | - | - | - | - |
-| ipconfig | `ipconfig` | - | T1016 | 
-| sysinfo | `sysinfo` | - | T1082 | 
-| ps | `ps` | - | T1059.001 | 
-| netstat | `netstat -an` | - | T1049 | 
-| getsid | `getsid` | - | - | 
-| hashdump | `hashdump` | - |  - | 
-| idle time | `idletime` | - | - |
-| arp | `arp` | - | T1557.002 |
-| route | `route` | - | T1016 |
+| ipconfig | `ipconfig` | Shows an attacker the users basic network config | T1016 | 
+| sysinfo | `sysinfo` | Shows an attacker a comprehensive layout of the users hardware and software config. | T1082 | 
+| ps | `ps` | Shows attackers exactly what services are running. | T1059.001 | 
+| netstat | `netstat -an` | Shows an attacker active network connections, open listening ports, and routing details. | T1049 | 
+| getsid | `getsid` | Reveals the user's SID to an attacker. | - | 
+| hashdump | `hashdump` | Reveals windows user account names and their password hashes. |  - | 
+| idle time | `idletime` | Reveals how long a system or user session has been inactive. | - |
+| arp | `arp` | Shows an attacker the local ARP table. | T1557.002 |
+| route | `route` | Reveals the machines internal network pathways, default gateway, and directly connected subnets. | T1016 |
 
 ### ⚡Ipconfig⚡
 <img width="340" height="266" alt="image" src="https://github.com/user-attachments/assets/8de8558e-5de7-49ab-b11c-3f62eba3fb2d" />
