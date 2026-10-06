@@ -59,9 +59,9 @@
 | sysinfo | `sysinfo` | Shows an attacker a comprehensive layout of the users hardware and software config. | T1082 | 
 | ps | `ps` | Shows attackers exactly what services are running. | T1059.001 | 
 | netstat | `netstat -an` | Shows an attacker active network connections, open listening ports, and routing details. | T1049 | 
-| getsid | `getsid` | Reveals the user's SID to an attacker. | - | 
-| hashdump | `hashdump` | Reveals windows user account names and their password hashes. |  - | 
-| idle time | `idletime` | Reveals how long a system or user session has been inactive. | - |
+| getsid | `getsid` | Reveals the user's SID to an attacker. | T1548.001 | 
+| hashdump | `hashdump` | Reveals windows user account names and their password hashes. | T1003 | 
+| idle time | `idletime` | Reveals how long a system or user session has been inactive. | T1497.003 |
 | arp | `arp` | Shows an attacker the local ARP table. | T1557.002 |
 | route | `route` | Reveals the machines internal network pathways, default gateway, and directly connected subnets. | T1016 |
 
