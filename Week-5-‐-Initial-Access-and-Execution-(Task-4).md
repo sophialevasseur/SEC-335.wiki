@@ -15,6 +15,28 @@
 3. Verify successful connection by viewing the Windows desktop remotely
 4. Record the entire RDP session from connection to logout of the RDP session
 
+## 🌹Windows🌹 
+### ⚡Enable RDP on the Windows 10 VM⚡
+* Enable Remote Desktop via System Properties, Group Policy, or the registry/firewall commands below.
+   * `REG ADD "HKLM\System\CurrentControlSet\Control\Terminal Server" /v fDenyTSConnections /t REG_DWORD /d 0 /f`
+   * `netsh advfirewall firewall set rule group="remote desktop" new enable=yes`
+
+<img width="855" height="260" alt="image" src="https://github.com/user-attachments/assets/1fe9baff-727a-4939-a596-e8319497aabd" />
+
+### ⚡Ensure that RDP is listening on port 3389⚡
+* `netstat -an | findstr 3389`
+<img width="481" height="135" alt="image" src="https://github.com/user-attachments/assets/6ed2897c-d168-4d0e-ac60-c5d6c6a2b322" />
+
+## 🌹Kali🌹 
+### ⚡Connect from kali to windows using xfreerdp3⚡ 
+* `xfreerdp3 /u:champuser /p:<CHAMPUSER_PASSWORD> /v:10.0.17.66 /cert:ignore`
+<img width="576" height="271" alt="image" src="https://github.com/user-attachments/assets/97687f46-ca0d-4ef5-a2e3-5deecd984d8a" />
+
+***
+
+<img width="868" height="583" alt="image" src="https://github.com/user-attachments/assets/e09b9cab-e031-4368-a34d-2b16e6484346" />
+
+
 # 💯Submission💯 
 <img width="474" height="250" alt="image" src="https://github.com/user-attachments/assets/5c6ba66f-f2bb-4f4d-88ed-50a615f7b1cc" />
 
