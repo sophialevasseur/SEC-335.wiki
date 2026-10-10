@@ -85,6 +85,16 @@
    * an explanation of how this technique achieves persistence and evasion, and 
    * the MITRE ATT&CK technique ID. 
 
+* MITRE ATT&CK technique ID:
+
+| Step | Technique | MITRE ATT&CK ID | 
+| -- | -- | -- | 
+| Trojanized legitimate software | Compromise Software Supply Chain | T1195.002 |
+| Binary padding/injection | Obfuscated Files: Binary Padding | T1027.001 |
+| Backdoor via legitimate software | Compromise Host Software Binary | T1554 |
+| Reverse shell callback | Non-Standard Port | T1571 |
+
+
 ### ❓Questions to Answer❓
 1. Why is it difficult for antivirus software to detect backdoored executables? 
    * It is difficult for antivirus software to detect backdoored executables because they blend very seamlessly into the real programs used. In this task, we see how easy it was for us to create a fake putty file that executes our malicious code on the target computer. 
