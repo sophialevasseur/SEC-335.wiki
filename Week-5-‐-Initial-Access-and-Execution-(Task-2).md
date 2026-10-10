@@ -73,9 +73,8 @@
 
 ### ❓Questions to Answer❓
 1. Why is it difficult for antivirus software to detect backdoored executables? 
-   * 
+   * It is difficult for antivirus software to detect backdoored executables because they blend very seamlessly into the real programs used. In this task, we see how easy it was for us to create a fake putty file that executes our malicious code on the target computer. 
 2. How could an attacker distribute a backdoored executable at scale?
-   * 
+   * An attacker could distribute a backdoored executable at scale by using a technique called Search Engine Optimization (SEO) poisoning. This attack is occurs when a hacker manipulates search engine results so that malicious websites are pushed to the top of the page. 
 3. What is the risk of using unsigned or unverified software from third-party sources?
-   * 
-
+   * The risk of using unsigned or unverified software from third party sources is that your device could be exposed to malicious executables, malware, viruses, and a lot of nasty things that could harm your device.
