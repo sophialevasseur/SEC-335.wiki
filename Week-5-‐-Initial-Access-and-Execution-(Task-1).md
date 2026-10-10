@@ -50,11 +50,10 @@
 # Submission💯 
 <img width="473" height="185" alt="image" src="https://github.com/user-attachments/assets/eabdc6df-e60b-4ab2-a827-b14b855b0653" />
 
-   1. a video showing the VBA editor with your macro code being pasted, ❌ 
-   2. a video of the macro executing and the download occurring, ❌
-   3. a video of the Meterpreter session being established in Metasploit, ❌
-   4. an explanation of how this macro achieves code execution, and 
-   5. the MITRE ATT&CK technique ID. 
+   1. A video showing the VBA editor with your macro code being pasted
+   2. A video of the macro executing and the download occurring
+   3. A video of the Meterpreter session being established in Metasploit
+   4. An explanation of how this macro achieves code execution, and the MITRE ATT&CK technique ID. 
 
 ### ❓Questions❓ 
 1. Why is the "AutoOpen" macro name significant? 
@@ -64,6 +63,15 @@
    * Make sure that users can't re-enable macros that were manually turned off
    * Macro privileges
    * Ensure macros can't contain sensitive information
+3. MTIRE ATT&CK technique ID: 
+
+| Step | Technique | MTIRE ATT&CK ID |
+| - | - | - |
+| Macro Execution | Spearphishing | T1566.001 |
+| Payload Download | Ingress Tool Transfer | T1105 |
+| Execution via Office Macro | User execution: malicious files | T1204.002 |
+| WScript.Shell Execution | command and scripting interpreter | T1059 |
+| Writing to Documents Folder | Hide artifacts | T1564 |
 
 # Resources: 
 * [Word Macros: The Risk](https://makeofficework.com/word_macros_the_risk.htm)
