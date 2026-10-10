@@ -99,7 +99,14 @@
 
 ### ❓Questions❓ 
 1. Why would you use reverse_https instead of reverse_tcp? 
+    * You would use reverse_https instead of reverse_tcp because it blends more seamlessly into network traffic. Reverse_tcp converts the traffic into plaintext which makes it easier to see the meterpreter session running. 
 2. Why is using a non-default port important for operational security? 
+   * Using a non-default port is important for operational security because it prevents easy detection from security systems. Default ports are often checked by IDS which make using them in a meterpreter session an unnecessary risk.
 3. Which of the 9 enumeration commands revealed the most valuable information for lateral movement and why? 
+   * I think that both arp and sysinfo revealed the most valuable information for lateral movement. The arp command shows us all the other hosts that the infected device has connected to without sending any additional packets out. The sysinfo command also revealed a good amount of information about the infected devices architecture. 
 4. How does the getuid output confirm the stolen credential attack was successful?
+   * The getiud output returns NT AUTHORITY\SYSTEM which confirms to us that the credentials we input into PSExec were valid and therefore excepted by the SMB service. 
 
+
+# Sources
+* [Working with Payloads](https://docs.rapid7.com/metasploit/working-with-payloads/)
