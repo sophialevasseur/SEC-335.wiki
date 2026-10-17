@@ -60,9 +60,13 @@ cat /etc/profile.d/*.sh                         # PATH manipulation      → V5
 
 | Commands | Output |
 | - | - |
-| - | - |
-| - | - |
-| - | - |
+| `id; sudo -l` | - |
+| `find / -perm -4000 -type f 2>/dev/null` | - |
+| `ls -la /etc/cron.d/ /etc/crontab` | - |
+| `grep -R "" /etc/cron.d/ 2>/dev/null` | - |
+| `find /opt /usr/local /etc -writable -type d` 2>/dev/null` |
+| `find /opt /etc -writable -type f 2>/dev/null` | - |
+| `cat /etc/profile.d/*.sh` | - |
 
 
 
