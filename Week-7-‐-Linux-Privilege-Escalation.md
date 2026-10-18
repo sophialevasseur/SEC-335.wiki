@@ -77,6 +77,20 @@
 
 ### [PATH Hijack](https://github.com/sophialevasseur/SEC-335/wiki/V5:-PATH-Hijack)
 
+## In this Lesson
+1. See how /etc/profile.d/*.sh shapes the environment of every login shell
+2. Understand why directory order in PATH is a security property
+3. Plant a command that a root login shell will run by bare name
+
+## The Vulnerability in Plain Terms
+* /etc/profile.d/lab-path.sh prepends the world-writable /opt/lab/bin to the PATH of every login shell - including root's. Remember the PATH rule from the Fundamentals: the shell runs the first match. So when root later types a bare command name like ls, the shell finds your ls first and runs it with root privileges. You are not attacking a program; you are attacking the order in which names are looked up.
+* The actual misconfiguration: /etc/profile.d/lab-path.sh prepends the world-writable /opt/lab/bin to login-shell PATH:
+```
+export PATH="/opt/lab/bin:$PATH"
+```
+
+
+
 # V6
 
 ### [World-Writable MOTD Directory](https://github.com/sophialevasseur/SEC-335/wiki/V6:-World%E2%80%90Writable-MOTD-Directory)
