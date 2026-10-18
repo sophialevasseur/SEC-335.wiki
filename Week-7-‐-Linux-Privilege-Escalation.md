@@ -63,6 +63,16 @@
 
 ### [Missing Binary](https://github.com/sophialevasseur/SEC-335/wiki/V4:-Missing-Binary)
 
+## In this Lesson:
+1. Recognise cron entries that reference files which do not exist
+2. Use ls -ld to check a directory itself rather than its contents
+3. Plant the missing binary and make it executable
+
+## The Vulnerability in Plain Terms
+* Every 5 minutes root tries to run /opt/lab/bin/agent - but that file was never installed. The directory it would live in is world-writable, so you can create the missing file. Cron does not care who wrote the file; it just runs it, as root, on schedule. This is the classic "plant the binary" opportunity: a privileged system referencing a name in a place attackers control.
+
+* The actual misconfiguration: /etc/cron.d/lab-agent runs /opt/lab/bin/agent, which does not exist, inside the world-writable /opt/lab/bin.
+
 # V5
 
 ### [PATH Hijack](https://github.com/sophialevasseur/SEC-335/wiki/V5:-PATH-Hijack)
