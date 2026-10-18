@@ -88,12 +88,24 @@
 ```
 export PATH="/opt/lab/bin:$PATH"
 ```
-
+| Command | Output | 
+| - | - | 
+| `export PATH=...` | sets the PATH variable and passes it to every program started afterwards. | 
+| `$PATH` | inserts the existing value, so the old directories remain - but behind /opt/lab/bin, which is now searched first. | 
 
 
 # V6
 
 ### [World-Writable MOTD Directory](https://github.com/sophialevasseur/SEC-335/wiki/V6:-World%E2%80%90Writable-MOTD-Directory)
+
+## In this Lesson
+1. Understand what pam_motd runs at login and as whom
+2. Drop a script into /etc/update-motd.d/ and trigger it by logging in
+3. See how login hooks double as persistence - and clean them up
+
+## The Vulnerability in Plain Terms
+* The message-of-the-day system rebuilds the login banner every time someone connects over SSH. It does that by running the scripts found in /etc/update-motd.d/ - as root. In this lab that folder is world-writable (0777), so you can add your own script. The next SSH login by anyone - including yourself - runs it with root privileges. Because the script stays there, it keeps firing on every login until someone removes it: this vector is also a lesson in persistence.
+* The actual misconfiguration: /etc/update-motd.d/ is mode 0777.
 
 # V7
 ### [SUID Python](https://github.com/sophialevasseur/SEC-335/wiki/V7:-SUID-Python)
