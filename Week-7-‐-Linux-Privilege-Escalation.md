@@ -109,3 +109,14 @@ export PATH="/opt/lab/bin:$PATH"
 
 # V7
 ### [SUID Python](https://github.com/sophialevasseur/SEC-335/wiki/V7:-SUID-Python)
+
+## In This Lesson
+1. Spot SUID binaries outside standard system paths
+2. Understand why a SUID scripting interpreter equals a root shell
+3. Escalate with one Python one-liner and verify
+
+## The Vulnerability in Plain Terms
+* /opt/lab/bin/python3 is a full copy of Python 3.10 with the SUID bit set (-rwsr-xr-x root root). From the Fundamentals: SUID means the program runs with its owner's privileges - here, root's. A general-purpose interpreter can open files and run commands as whatever user it is, so a SUID Python is not a "program with extra rights", it is a root shell with a friendly prompt. Normal SUID tools like sudo are carefully written to drop privileges; an interpreter has no such discipline. The pattern is documented on GTFOBins.
+
+* The actual misconfiguration: /opt/lab/bin/python3 is a full copy of Python 3.10 with the SUID bit set.
+
