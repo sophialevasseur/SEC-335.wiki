@@ -26,14 +26,40 @@
 * A script named backup.sh is scheduled to run as root every 5 minutes. The folder it lives in is world-writable (0777), which means you - an ordinary user - can rewrite that script. The schedule and the owner are safe; the contents are not. When the clock next hits the schedule, root executes whatever you wrote.
 * The actual misconfiguration: /opt/lab/bin is mode 0777, and root runs /opt/lab/bin/backup.sh every 5 minutes via /etc/cron.d/lab-backup.
 
-### [V2: sudo NOPASSWD Wildcard (find)](https://github.com/sophialevasseur/SEC-335/wiki/V2:-sudo-NOPASSWD-Wildcard-(find))
+# V2
 
-### [V3: World-Writable Cron Script](https://github.com/sophialevasseur/SEC-335/wiki/V3:-World%E2%80%90Writable-Cron-Script)
+### [sudo NOPASSWD Wildcard (find)](https://github.com/sophialevasseur/SEC-335/wiki/V2:-sudo-NOPASSWD-Wildcard-(find))
 
-### [V4: Missing Binary](https://github.com/sophialevasseur/SEC-335/wiki/V4:-Missing-Binary)
+## In this lesson:
+1. Read a sudoers rule from sudo -l output
+2. See why a wildcard in a sudoers command defeats the restriction
+3. Turn find -exec into an instant root shell
 
-### [V5: PATH Hijack](https://github.com/sophialevasseur/SEC-335/wiki/V5:-PATH-Hijack)
+## The Vulnerability in Plain Terms
+* Your account may run one command as root with no password: find. It looks tightly restricted - it is even limited to a pattern, /opt/lab/tools/*. But the * wildcard matches anything, and find has an -exec option that runs any program it is told to. So the "limited" permission actually allows a full root shell. This class of mistake is catalogued by the GTFOBins project.
 
-### [V6: World-Writable MOTD Directory](https://github.com/sophialevasseur/SEC-335/wiki/V6:-World%E2%80%90Writable-MOTD-Directory)
+* The actual misconfiguration: /etc/sudoers.d/lab-find grants group lab passwordless sudo for a pattern:
 
-### [V7: SUID Python](https://github.com/sophialevasseur/SEC-335/wiki/V7:-SUID-Python)
+```
+%lab ALL=(ALL) NOPASSWD: /usr/bin/find /opt/lab/tools/*
+```
+* Read it field by field: %lab = the group lab (the % means "group"); ALL = on any host; (ALL) = as any target user; NOPASSWD = no password; the rest is the only command line supposedly allowed.
+
+# V3
+
+### [World-Writable Cron Script](https://github.com/sophialevasseur/SEC-335/wiki/V3:-World%E2%80%90Writable-Cron-Script)
+
+# V4
+
+### [Missing Binary](https://github.com/sophialevasseur/SEC-335/wiki/V4:-Missing-Binary)
+
+# V5
+
+### [PATH Hijack](https://github.com/sophialevasseur/SEC-335/wiki/V5:-PATH-Hijack)
+
+# V6
+
+### [World-Writable MOTD Directory](https://github.com/sophialevasseur/SEC-335/wiki/V6:-World%E2%80%90Writable-MOTD-Directory)
+
+# V7
+### [SUID Python](https://github.com/sophialevasseur/SEC-335/wiki/V7:-SUID-Python)
