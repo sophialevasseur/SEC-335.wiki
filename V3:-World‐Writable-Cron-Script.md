@@ -46,8 +46,7 @@ id                   # uid=0(root)
 uid=0(root) gid=0(root) groups=0(root)
 ```
 
-***
-**SCREENSHOT**
+<img width="664" height="116" alt="image" src="https://github.com/user-attachments/assets/cddfb9c6-4c7d-499c-ac8a-950335641659" />
 
 ***
 
