@@ -49,6 +49,16 @@
 
 ### [World-Writable Cron Script](https://github.com/sophialevasseur/SEC-335/wiki/V3:-World%E2%80%90Writable-Cron-Script)
 
+## In this lesson: 
+1. Spot world-writable files (not just directories) with find -perm -0002
+2. Understand why the contents of a root-run file matter more than its path
+3. Overwrite the script and verify with a root-owned evidence file
+
+## The Vulnerability in Plain Terms
+* Root runs /opt/lab/scripts/rotate.sh every 5 minutes. The script is mode 0777 - readable, writable, and executable by everyone - so any account on the box can rewrite what root executes. This is V1's problem without the extra step: here the script file itself is the writable thing.
+
+* The actual misconfiguration: /opt/lab/scripts/rotate.sh is mode 0777 and is run by root every 5 minutes via /etc/cron.d/lab-rotate.
+
 # V4
 
 ### [Missing Binary](https://github.com/sophialevasseur/SEC-335/wiki/V4:-Missing-Binary)
