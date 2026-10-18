@@ -56,9 +56,7 @@ chmod +x /opt/lab/bin/agent
 id                   # uid=0(root)
 uid=0(root) gid=0(root) groups=0(root)
 ```
-***
-**SCREENSHOT**
-***
+<img width="669" height="110" alt="image" src="https://github.com/user-attachments/assets/90261b51-5c66-41e7-9f08-30c3e4de99cc" />
 
 ## Proof
 * id prints uid=0(root); the fire-and-forget variant id > /tmp/pwned_4 produces a root-owned /tmp/pwned_4 you can confirm with ls -la /tmp/pwned_4.
