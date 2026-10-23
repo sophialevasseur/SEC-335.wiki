@@ -7,26 +7,26 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 | # | Command | Description |
 | -- | -- | -- |
-| 13 | Sudo privileges granted to the current account, including NOPASSWD entries |
-| 14 | Logged-in users, active sessions, and login history |
-| 15 | Shell command history left behind by local users |
-| 16 | Environment variables of the current shell and running processes |
-| 17 | SUID and SGID binaries on the filesystem |
-| 18 | File capabilities assigned to installed binaries |
-| 19 | Scheduled tasks: cron jobs and systemd timers |
-| 20 | Installed security tools and EDR agents, and whether they are running |
-| 21 | Installed software package inventory |
-| 22 | Kernel version and build information |
-| 23 | Mounted filesystems and free disk space |
-| 24 | SSH keys, authorized_keys files, and SSH client/server configuration |
-| 25 | Password hash store - permissions and readability |
-| 26 | Authentication events and failed login attempts recorded in system logs |
-| 27 | Running containers and container runtime socket permissions |
-| 28 | SELinux or AppArmor status |
-| 29 | Exported NFS / network file shares |
-| 30 | Hostname, FQDN, and configured domain membership |
-| 31 | World-writable files and directories in system locations |
-| 32 | Files opened by running processes, including deleted-but-still-open files |
+| 13 | -- | Sudo privileges granted to the current account, including NOPASSWD entries |
+| 14 | -- | Logged-in users, active sessions, and login history |
+| 15 | -- | Shell command history left behind by local users |
+| 16 | -- | Environment variables of the current shell and running processes |
+| 17 | -- | SUID and SGID binaries on the filesystem |
+| 18 | -- | File capabilities assigned to installed binaries |
+| 19 | -- | Scheduled tasks: cron jobs and systemd timers |
+| 20 | -- | Installed security tools and EDR agents, and whether they are running |
+| 21 | -- | Installed software package inventory |
+| 22 | -- | Kernel version and build information |
+| 23 | -- | Mounted filesystems and free disk space |
+| 24 | -- | SSH keys, authorized_keys files, and SSH client/server configuration |
+| 25 | -- | Password hash store - permissions and readability |
+| 26 | -- | Authentication events and failed login attempts recorded in system logs |
+| 27 | -- | Running containers and container runtime socket permissions |
+| 28 | -- | SELinux or AppArmor status |
+| 29 | -- | Exported NFS / network file shares |
+| 30 | -- | Hostname, FQDN, and configured domain membership |
+| 31 | -- | World-writable files and directories in system locations |
+| 32 | -- | Files opened by running processes, including deleted-but-still-open files |
 
 ### 13: 
 1. The exact command you ran
