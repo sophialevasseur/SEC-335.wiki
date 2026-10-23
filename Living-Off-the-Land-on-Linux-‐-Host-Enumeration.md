@@ -25,14 +25,38 @@ On Windows, LOLBins are documented in the LOLBAS project. On Linux (https://gtfo
 * [T1016 - System Network Configuration Discovery](https://attack.mitre.org/techniques/T1016/)
 * [T1059.004 - Command and Scripting Interpreter: Unix Shell](https://attack.mitre.org/techniques/T1059/004/)
 
+## Lab Environment Setup
+Use your container VM on 192.168.3.205. You need a standard (non-root) lab user account AND a sudo user account and access to your GitHub repository for submissions.
+
+### Compression Tools
+Your lab environment provides some compression tools. You can use either of them in this assignment:
+
+   * **tar** - creates .tar archives (optionally compressed with gzip, bzip2, or xz)
+   * **gzip** - creates .gz archives for single files
+   * **zip** (Info-ZIP) - creates .zip archives
+   * **7z** (p7zip) - creates .7z archives
+
+**Prerequisites - complete before starting Task 1:**
+   1. Read the documentation (man pages) for the selected compression tool above
+   2. Verify the tool is installed (which tar gzip zip 7z) and install it if is missing
+   3. Read how to decompress the archive format you will create
+
+<img width="475" height="107" alt="image" src="https://github.com/user-attachments/assets/752da7b8-e34a-4aa5-b7de-778bcc30e1ec" />
+
+# Tasks
+
+## Task 1: Enumeration (30 points)
+### Objective
+* Use Linux LOLBins to enumerate host information. Save the output of each command to a separate file.
+
+### [Enumeration Commands](https://github.com/sophialevasseur/SEC-335/wiki/Enumeration-Commands)
+
+### [Discover Commands](https://github.com/sophialevasseur/SEC-335/wiki/Discover-Commands)
 
 
+### [Additional Research](https://github.com/sophialevasseur/SEC-335/wiki/Additional-Research)
 
-
-
-
-
-
+### [Compression](https://github.com/sophialevasseur/SEC-335/wiki/Compression)
 
 
 
