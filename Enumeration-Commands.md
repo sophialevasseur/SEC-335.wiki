@@ -9,24 +9,27 @@
 
 | # | Command | Description |
 | -- | -- | -- |
-| 1 | - | Current user, groups, and privileges |
-| 2 | - | Running processes |
-| 3 | - | Open network sockets and connections |
-| 4 | - | Running services |
-| 5 | - | All local user accounts |
-| 6 | - | All local groups |
-| 7 | - | Users in the sudo (administrators) group |
-| 8 | - | Network configuration (IP, gateway, DNS) |
-| 9 | - | Firewall policies |
-| 10 | - | ARP table |
-| 11 | - | SMB sessions |
-| 12 | - | System information |
+| 1 | `id` | Current user, groups, and privileges |
+| 2 | `ps aux` | Running processes |
+| 3 | `sudo ss -tupna` | Open network sockets and connections |
+| 4 | `systemctl list-units --type=service --state=running` | Running services |
+| 5 | `cat /etc/passwd` | All local user accounts |
+| 6 | `cat /etc/group` | All local groups |
+| 7 | `members sudo`| Users in the sudo (administrators) group |
+| 8 | `ip address show` or `ip a` | Network configuration (IP, gateway, DNS) |
+| 9 | `sudo firewall-cmd --list-all` | Firewall policies |
+| 10 | `ip neigh show` | ARP table |
+| 11 | `sudo smbstatus` | SMB sessions |
+| 12 | `uname -a` | System information |
 
 ### 1: 
 1. The exact command you ran
+   * `id`
 2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
 3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
-4. The MITRE ATT&CK technique ID
+   * 
+4. The MITRE ATT&CK technique ID\
+   * 
 
 ### 2: 
 1. The exact command you ran
@@ -34,11 +37,19 @@
 3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
 4. The MITRE ATT&CK technique ID
 
+
 ### 3: 
 1. The exact command you ran
 2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
 3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
 4. The MITRE ATT&CK technique ID
+
+* What the flags mean: 
+   * -t: Displays TCP sockets.
+   * -u: Displays UDP sockets.
+   * -p: Shows the process name and PID utilizing the socket (requires sudo).
+   * -n: Shows numeric port numbers and IP addresses instead of resolving names.
+   * -a: Displays all sockets (both listening and established connections).
 
 
 ### 4: 
