@@ -30,28 +30,25 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 ### 13: 
 1. The exact command you ran
-   * ``
+   * `sudo -l`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `sudo -l` reveals to an attacker which commands the current user can run as root.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1069.001**
+   * Technique Name: **Permission Groups Discovery**
+   * Tactic: **Discovery**
 
+*** 
 
 ### 14: 
 1. The exact command you ran
-   * ``
+   * `who`
 2. Screenshot of command:
 
-
-***
 
 3. What the output reveals to an attacker:
    * 
@@ -61,310 +58,291 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
    * Technique Name: 
    * Tactic: 
 
+*** 
 
 ### 15: 
 1. The exact command you ran
-   * ``
+   * `cat ~/.bash_history`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The `cat ~/.bash_history` command reveals to an attacker commands previously typed, gathering information like passwords, API keys, host names, and paths typed.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1552.003**
+   * Technique Name: **Unsecured Credentials**
+   * Tactic: **Credential Access**
 
+*** 
 
 ### 16: 
 1. The exact command you ran
-   * ``
+   * `env`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `env` shows an attacker the current shells environment variables, which can hold information such as database passwords, tokens, and cloud credentials. 
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1082**
+   * Technique Name: **System Information Discovery**
+   * Tactic: **Discovery**
 
+*** 
 
 ### 17: 
 1. The exact command you ran
-   * ``
+   * `find / -perm -4000 -type f 2>/dev/null`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `find / -perm -4000 -type f 2>/dev/null` shows an attacker a list of SUID files.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1083**
+   * Technique Name: **File and Directory Discovery**
+   * Tactic: **Discovery**
 
-
+*** 
 
 ### 18: 
 1. The exact command you ran
-   * ``
+   * `getcap -r / 2>/dev/null`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `getcap -r / 2>/dev/null` shows an attacker binaries carry file capabilities. 
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1083**
+   * Technique Name: **File and Directory Discovery**
+   * Tactic: **Discovery**
 
+*** 
 
 ### 19: 
 1. The exact command you ran
-   * ``
+   * `systemctl list-timers --all`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `systemctl list-timers --all` shows an attacker scheduled jobs and timers on the host, revealing recurring tasks that they could infect. 
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1053.003**
+   * Technique Name: **Scheduled Task/Job**
+   * Tactic: **Discovery**
 
+*** 
 
 ### 20: 
 1. The exact command you ran
-   * ``
+   * `systemctl list-units --type=service --state=running`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `systemctl list-units --type=service --state=running` shows an attacker which services are active so they can plan to evade or disable them. 
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1518.001**
+   * Technique Name: **Software Discovery**
+   * Tactic: **Discovery**
 
+*** 
 
 ### 21: 
 1. The exact command you ran
-   * ``
+   * `dpkg -l`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `dpkg -l` reveals to an attacker every installed package and its version.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1518**
+   * Technique Name: **Software Discovery**
+   * Tactic: **Discovery**
 
-
+*** 
 
 ### 22: 
 1. The exact command you ran
-   * ``
+   * `uname -a`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `uname -a` shows an attacker the kernel version, architecture, and build. 
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1082**
+   * Technique Name: **System Information Discovery**
+   * Tactic: **Discovery**
 
+*** 
 
 ### 23: 
 1. The exact command you ran
-   * ``
+   * `df -h`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `df -h` shows an attacker what file systems are mounted and how much space is free.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1082**
+   * Technique Name: **System Information Discovery**
+   * Tactic: **Discovery** 
 
+*** 
 
 ### 24: 
 1. The exact command you ran
-   * ``
+   * `cat ~/.ssh/authorized_keys`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `cat ~/.ssh/authorized_keys` shows an attacker which keys can log into accounts on the host.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1552.004**
+   * Technique Name: **Unsecured Credentials**
+   * Tactic: **Credential Access**
 
+*** 
 
 ### 25: 
 1. The exact command you ran
-   * ``
+   * `ls -l /etc/shadow`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `ls -l /etc/shadow` shows an attacker the permissions on the password hash file.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1003.008**
+   * Technique Name: **OS Credential Dumping**
+   * Tactic: **Credential Access**
 
+*** 
 
 ### 26: 
 1. The exact command you ran
-   * ``
+   * `cat /var/log/auth.log`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `cat /var/log/auth.log` reveals to an attacker authentication events and failed logins.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1654**
+   * Technique Name: **Log Enumeration**
+   * Tactic: **Discovery**
 
+*** 
 
 ### 27: 
 1. The exact command you ran
-   * ``
+   * `docker ps`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `docker ps` reveals to an attacker running containers and if the docker socket is accessible.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1613**
+   * Technique Name: **Container and Resource Discovery**
+   * Tactic: **Discovery**
+
+*** 
 
 ### 28: 
 1. The exact command you ran
-   * ``
+   * `sestatus`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `sestatus` reveals to an attacker whether mandatory access controls are enforcing, permissive, or off.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1518.001**
+   * Technique Name: **Software Discovery**
+   * Tactic: **Discovery**
 
+*** 
 
 ### 29: 
 1. The exact command you ran
-   * ``
+   * `showmount -e localhost`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `showmount -e localhost` reveals to an attacker which directories the host shares over NFS and to who. 
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1135**
+   * Technique Name: **Network Share Discovery**
+   * Tactic: **Discovery**
 
+*** 
 
 ### 30: 
 1. The exact command you ran
-   * ``
+   * `hostnamectl`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `hostnamectl` reveals to an attacker the hostname and OS details.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1082**
+   * Technique Name: **System Information Discovery**
+   * Tactic: **Discovery**
 
+*** 
 
 ### 31: 
 1. The exact command you ran
-   * ``
+   * `find / -xdev -type f -perm -0002 2>/dev/null`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `find / -xdev -type f -perm -0002 2>/dev/null` reveals to an attacker files anyone can write to. 
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1083**
+   * Technique Name: **File and Directory Discovery**
+   * Tactic: **Discovery**
 
+*** 
 
 ### 32: 
 1. The exact command you ran
-   * ``
+   * `lsof`
 2. Screenshot of command:
 
 
-***
-
 3. What the output reveals to an attacker:
-   * 
+   * The output of `lsof` reveals to an attacker which files each process has open. 
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1083**
+   * Technique Name: **File and Directory Discovery**
+   * Tactic: **Discovery**
 
