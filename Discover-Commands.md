@@ -8,24 +8,24 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 | # | Command | Description |
 | -- | -- | -- |
 | 13 | `sudo -l` | Sudo privileges granted to the current account, including NOPASSWD entries |
-| 14 | `who` | Logged-in users, active sessions, and login history |
+| 14 | `w` | Logged-in users, active sessions, and login history |
 | 15 | `cat ~/.bash_history` | Shell command history left behind by local users |
 | 16 | `env` | Environment variables of the current shell and running processes |
-| 17 | `find / -perm -4000 -o -perm -2000` | SUID and SGID binaries on the filesystem |
-| 18 | `getcap -r /` | File capabilities assigned to installed binaries |
-| 19 | `crontab -l` | Scheduled tasks: cron jobs and systemd timers |
-| 20 | `systemctl list-units --type=service` | Installed security tools and EDR agents, and whether they are running |
+| 17 | `find / -perm -4000 -type f 2>/dev/null` | SUID and SGID binaries on the filesystem |
+| 18 | `getcap -r / 2>/dev/null` | File capabilities assigned to installed binaries |
+| 19 | `systemctl list-timers --all` | Scheduled tasks: cron jobs and systemd timers |
+| 20 | `ssystemctl list-units --type=service --state=running` | Installed security tools and EDR agents, and whether they are running |
 | 21 | `dpkg -l` | Installed software package inventory |
 | 22 | `uname -a` | Kernel version and build information |
-| 23 | `mount` | Mounted filesystems and free disk space |
-| 24 | `cat /etc/ssh/sshd_config` | SSH keys, authorized_keys files, and SSH client/server configuration |
-| 25 | `cat /etc/shadow` | Password hash store - permissions and readability |
-| 26 | `journalctl -u ssh` | Authentication events and failed login attempts recorded in system logs |
+| 23 | `df -h` | Mounted filesystems and free disk space |
+| 24 | `cat ~/.ssh/authorized_keys` | SSH keys, authorized_keys files, and SSH client/server configuration |
+| 25 | `ls -l /etc/shadow` | Password hash store - permissions and readability |
+| 26 | `cat /var/log/auth.log` | Authentication events and failed login attempts recorded in system logs |
 | 27 | `docker ps` | Running containers and container runtime socket permissions |
 | 28 | `sestatus` | SELinux or AppArmor status |
-| 29 | `showmount -e` | Exported NFS / network file shares |
+| 29 | `showmount -e localhost` | Exported NFS / network file shares |
 | 30 | `hostnamectl` | Hostname, FQDN, and configured domain membership |
-| 31 | `find / -perm -0002 -type f` | World-writable files and directories in system locations |
+| 31 | `find / -xdev -type f -perm -0002 2>/dev/null` | World-writable files and directories in system locations |
 | 32 | `lsof` | Files opened by running processes, including deleted-but-still-open files |
 
 ### 13: 
@@ -46,17 +46,17 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 ### 14: 
 1. The exact command you ran
-   * `who`
+   * `w`
 2. Screenshot of command:
 
 
 3. What the output reveals to an attacker:
-   * 
+   * The output of `w` show an attacker who is logged in at the moment and what they are doing.
  
 4. The MITRE ATT&CK technique ID
-   * MITRE technique ID: 
-   * Technique Name: 
-   * Tactic: 
+   * MITRE technique ID: **T1033**
+   * Technique Name: **System Owner/User Discovery**
+   * Tactic: **Discovery**
 
 *** 
 
