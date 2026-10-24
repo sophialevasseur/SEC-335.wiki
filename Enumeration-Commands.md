@@ -25,9 +25,14 @@
 ### 1: 
 1. The exact command you ran
    * `id`
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
    * Commands such as `id` are useful to attackers because they reveal active users on the system that they can then use other enumeration commands to gather more information about the listed users. 
+
 4. The MITRE ATT&CK technique ID\
    * **T1033** – System Owner/User Discovery 
       * Tactic: Discovery
@@ -36,17 +41,29 @@
 
 ### 2: 
 1. The exact command you ran
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
-4. The MITRE ATT&CK technique ID
-   * **T1057**
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
    * 
+
+4. The MITRE ATT&CK technique ID
+   * **T1057** 
+   * Tactic - Discovery
 
 
 ### 3: 
 1. The exact command you ran
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
+   * 
+ 
 4. The MITRE ATT&CK technique ID
 
 * What the flags mean: 
@@ -59,59 +76,113 @@
 
 ### 4: 
 1. The exact command you ran
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
+   * 
+ 
 4. The MITRE ATT&CK technique ID
 
 
 ### 5: 
 1. The exact command you ran
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
+   * 
+ 
 4. The MITRE ATT&CK technique ID
 
 
 ### 6: 
 1. The exact command you ran
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
+   * 
+ 
 4. The MITRE ATT&CK technique ID
 
 
 ### 7: 
 1. The exact command you ran
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
+   * 
+ 
 4. The MITRE ATT&CK technique ID
 
 
 ### 8: 
 1. The exact command you ran
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
+   * 
+ 
 4. The MITRE ATT&CK technique ID
 
 
 ### 9: 
 1. The exact command you ran
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
+   * 
+ 
 4. The MITRE ATT&CK technique ID
 
 ### 10: 
 1. The exact command you ran
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
+   * 
+ 
 4. The MITRE ATT&CK technique ID
 
 ### 11: 
 1. The exact command you ran
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
+   * 
+ 
 4. The MITRE ATT&CK technique ID
 
 ### 12: 
 1. The exact command you ran
-2. A screenshot of YOUR output (not copied from this document or the internet). It can be partial output.
-3. A paragraph explaining what the output reveals to an attacker, referencing specific fields from your actual output (hostname, IP addresses, usernames, group memberships, listening ports, etc.)
+2. Screenshot of command:
+
+
+***
+
+3. What the output reveals to an attacker:
+   * 
+ 
 4. The MITRE ATT&CK technique ID
