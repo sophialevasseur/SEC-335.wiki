@@ -8,7 +8,7 @@
 
 
 | # | Command | Description |
-| -- | -- | -- |
+| -- | -- | -- |`
 | 1 | `id` | Current user, groups, and privileges |
 | 2 | `ps aux` | Running processes |
 | 3 | `sudo ss -tupna` | Open network sockets and connections |
