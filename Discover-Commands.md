@@ -28,11 +28,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 | 31 | `find / -xdev -type f -perm -0002 2>/dev/null` | World-writable files and directories in system locations |
 | 32 | `lsof` | Files opened by running processes, including deleted-but-still-open files |
 
-### 13: 
+### 13: Sudo privileges granted to the current account, including NOPASSWD entries ✅ 
 1. The exact command you ran
    * `sudo -l`
 2. Screenshot of command:
-
+<img width="605" height="239" alt="image" src="https://github.com/user-attachments/assets/fff22e8d-ea26-42d2-9ae8-78b4bc2034ef" />
 
 3. What the output reveals to an attacker:
    * The output of `sudo -l` reveals to an attacker which commands the current user can run as root.
@@ -44,11 +44,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 14: 
+### 14: Logged-in users, active sessions, and login history ✅ 
 1. The exact command you ran
    * `w`
 2. Screenshot of command:
-
+<img width="520" height="92" alt="image" src="https://github.com/user-attachments/assets/3fb5dde1-25dc-49f9-bce7-21fab40f95dc" />
 
 3. What the output reveals to an attacker:
    * The output of `w` show an attacker who is logged in at the moment and what they are doing.
@@ -60,7 +60,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 15: 
+### 15: Shell command history left behind by local users ❌ 
 1. The exact command you ran
    * `cat ~/.bash_history`
 2. Screenshot of command:
@@ -76,7 +76,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 16: 
+### 16: Environment variables of the current shell and running processes ❌
 1. The exact command you ran
    * `env`
 2. Screenshot of command:
@@ -92,7 +92,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 17: 
+### 17: SUID and SGID binaries on the filesystem ❌
 1. The exact command you ran
    * `find / -perm -4000 -type f 2>/dev/null`
 2. Screenshot of command:
@@ -108,7 +108,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 18: 
+### 18: File capabilities assigned to installed binaries ❌
 1. The exact command you ran
    * `getcap -r / 2>/dev/null`
 2. Screenshot of command:
@@ -124,7 +124,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 19: 
+### 19: Scheduled tasks: cron jobs and systemd timers ❌
 1. The exact command you ran
    * `systemctl list-timers --all`
 2. Screenshot of command:
@@ -140,7 +140,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 20: 
+### 20: Installed security tools and EDR agents, and whether they are running ❌
 1. The exact command you ran
    * `systemctl list-units --type=service --state=running`
 2. Screenshot of command:
@@ -156,7 +156,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 21: 
+### 21: ❌
 1. The exact command you ran
    * `dpkg -l`
 2. Screenshot of command:
@@ -172,7 +172,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 22: 
+### 22: ❌
 1. The exact command you ran
    * `uname -a`
 2. Screenshot of command:
@@ -188,7 +188,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 23: 
+### 23: ❌
 1. The exact command you ran
    * `df -h`
 2. Screenshot of command:
@@ -204,7 +204,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 24: 
+### 24: ❌
 1. The exact command you ran
    * `cat ~/.ssh/authorized_keys`
 2. Screenshot of command:
@@ -236,7 +236,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 26: 
+### 26: ❌
 1. The exact command you ran
    * `cat /var/log/auth.log`
 2. Screenshot of command:
@@ -252,7 +252,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 27: 
+### 27: ❌
 1. The exact command you ran
    * `docker ps`
 2. Screenshot of command:
@@ -268,7 +268,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 28: 
+### 28: ❌
 1. The exact command you ran
    * `sestatus`
 2. Screenshot of command:
@@ -284,7 +284,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 29: 
+### 29: ❌
 1. The exact command you ran
    * `showmount -e localhost`
 2. Screenshot of command:
@@ -300,7 +300,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 30: 
+### 30: ❌
 1. The exact command you ran
    * `hostnamectl`
 2. Screenshot of command:
@@ -316,7 +316,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 31: 
+### 31: ❌
 1. The exact command you ran
    * `find / -xdev -type f -perm -0002 2>/dev/null`
 2. Screenshot of command:
@@ -332,7 +332,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 32: 
+### 32: ❌
 1. The exact command you ran
    * `lsof`
 2. Screenshot of command:
