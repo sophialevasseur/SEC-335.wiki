@@ -76,11 +76,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 16: Environment variables of the current shell and running processes ❌
+### 16: Environment variables of the current shell and running processes ✅ 
 1. The exact command you ran
    * `env`
 2. Screenshot of command:
-
+<img width="436" height="244" alt="image" src="https://github.com/user-attachments/assets/fcf3b1b3-71fb-4cf1-938b-8f2bfa70a49f" />
 
 3. What the output reveals to an attacker:
    * The output of `env` shows an attacker the current shells environment variables, which can hold information such as database passwords, tokens, and cloud credentials. 
@@ -92,11 +92,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 17: SUID and SGID binaries on the filesystem ❌
+### 17: SUID and SGID binaries on the filesystem ✅ 
 1. The exact command you ran
    * `find / -perm -4000 -type f 2>/dev/null`
 2. Screenshot of command:
-
+<img width="356" height="215" alt="image" src="https://github.com/user-attachments/assets/49676b86-dd81-4abd-b993-9407430d7942" />
 
 3. What the output reveals to an attacker:
    * The output of `find / -perm -4000 -type f 2>/dev/null` shows an attacker a list of SUID files.
@@ -108,11 +108,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 18: File capabilities assigned to installed binaries ❌
+### 18: File capabilities assigned to installed binaries ✅ 
 1. The exact command you ran
    * `getcap -r / 2>/dev/null`
 2. Screenshot of command:
-
+<img width="509" height="109" alt="image" src="https://github.com/user-attachments/assets/3dfce7bd-e124-427c-9df9-6b68c7c3f40a" />
 
 3. What the output reveals to an attacker:
    * The output of `getcap -r / 2>/dev/null` shows an attacker binaries carry file capabilities. 
@@ -156,7 +156,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 21: ❌
+### 21: Installed software package inventory ❌
 1. The exact command you ran
    * `dpkg -l`
 2. Screenshot of command:
@@ -172,7 +172,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 22: ❌
+### 22: Kernel version and build information ❌
 1. The exact command you ran
    * `uname -a`
 2. Screenshot of command:
@@ -188,7 +188,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 23: ❌
+### 23: Mounted filesystems and free disk space ❌
 1. The exact command you ran
    * `df -h`
 2. Screenshot of command:
@@ -204,7 +204,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 24: ❌
+### 24: SSH keys, authorized_keys files, and SSH client/server configuration ❌
 1. The exact command you ran
    * `cat ~/.ssh/authorized_keys`
 2. Screenshot of command:
@@ -220,7 +220,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 25: 
+### 25: Password hash store - permissions and readability ❌ 
 1. The exact command you ran
    * `ls -l /etc/shadow`
 2. Screenshot of command:
@@ -236,7 +236,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 26: ❌
+### 26: Authentication events and failed login attempts recorded in system logs ❌
 1. The exact command you ran
    * `cat /var/log/auth.log`
 2. Screenshot of command:
@@ -252,7 +252,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 27: ❌
+### 27: Running containers and container runtime socket permissions ❌
 1. The exact command you ran
    * `docker ps`
 2. Screenshot of command:
@@ -268,7 +268,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 28: ❌
+### 28: SELinux or AppArmor status ❌
 1. The exact command you ran
    * `sestatus`
 2. Screenshot of command:
@@ -284,7 +284,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 29: ❌
+### 29: Exported NFS / network file shares ❌
 1. The exact command you ran
    * `showmount -e localhost`
 2. Screenshot of command:
@@ -300,7 +300,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 30: ❌
+### 30: Hostname, FQDN, and configured domain membership ❌
 1. The exact command you ran
    * `hostnamectl`
 2. Screenshot of command:
@@ -316,7 +316,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 31: ❌
+### 31: World-writable files and directories in system locations ❌
 1. The exact command you ran
    * `find / -xdev -type f -perm -0002 2>/dev/null`
 2. Screenshot of command:
@@ -332,7 +332,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 32: ❌
+### 32: Files opened by running processes, including deleted-but-still-open files ❌
 1. The exact command you ran
    * `lsof`
 2. Screenshot of command:
