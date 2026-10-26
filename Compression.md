@@ -10,7 +10,7 @@ vim enumeration_discovery.sh
 ```
 
 2. Write your script with all 32 commands
-   * [enumeration_discovery.sh](https://github.com/sophialevasseur/SEC-335/tree/main/Week%209)
+   * [enumeration_discovery.sh](https://github.com/sophialevasseur/SEC-335/blob/main/Week%209/enumeration_discovery.sh)
 
 3. Make the script executable
 ```
@@ -21,3 +21,7 @@ chmod +x enumeration_discovery.sh
 ```
 ./enumeration_discovery.sh
 ```
+
+
+
+
