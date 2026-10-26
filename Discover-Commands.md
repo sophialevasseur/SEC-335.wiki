@@ -124,10 +124,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 19: Scheduled tasks: cron jobs and systemd timers ❌
+### 19: Scheduled tasks: cron jobs and systemd timers ✅ 
 1. The exact command you ran
    * `systemctl list-timers --all`
 2. Screenshot of command:
+<img width="477" height="176" alt="image" src="https://github.com/user-attachments/assets/e8400fc7-b691-41a3-93dc-d47d35d7ff44" />
 
 
 3. What the output reveals to an attacker:
@@ -140,11 +141,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 20: Installed security tools and EDR agents, and whether they are running ❌
+### 20: Installed security tools and EDR agents, and whether they are running ✅ 
 1. The exact command you ran
    * `systemctl list-units --type=service --state=running`
 2. Screenshot of command:
-
+<img width="618" height="342" alt="image" src="https://github.com/user-attachments/assets/276728d5-f0e5-4493-bd67-b5cf6f0a162c" />
 
 3. What the output reveals to an attacker:
    * The output of `systemctl list-units --type=service --state=running` shows an attacker which services are active so they can plan to evade or disable them. 
@@ -156,11 +157,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 21: Installed software package inventory ❌
+### 21: Installed software package inventory ✅ 
 1. The exact command you ran
    * `dpkg -l`
 2. Screenshot of command:
-
+<img width="617" height="273" alt="image" src="https://github.com/user-attachments/assets/172d6c3c-d8c5-4757-af10-c4e82d8b5ad1" />
 
 3. What the output reveals to an attacker:
    * The output of `dpkg -l` reveals to an attacker every installed package and its version.
@@ -172,11 +173,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 22: Kernel version and build information ❌
+### 22: Kernel version and build information ✅ 
 1. The exact command you ran
    * `uname -a`
 2. Screenshot of command:
-
+<img width="615" height="71" alt="image" src="https://github.com/user-attachments/assets/8f78fa25-abb4-4555-8389-b63720b134ab" />
 
 3. What the output reveals to an attacker:
    * The output of `uname -a` shows an attacker the kernel version, architecture, and build. 
@@ -188,11 +189,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 23: Mounted filesystems and free disk space ❌
+### 23: Mounted filesystems and free disk space ✅ 
 1. The exact command you ran
    * `df -h`
 2. Screenshot of command:
-
+<img width="515" height="155" alt="image" src="https://github.com/user-attachments/assets/1256867a-91db-41ef-aadf-5e9376b31d70" />
 
 3. What the output reveals to an attacker:
    * The output of `df -h` shows an attacker what file systems are mounted and how much space is free.
@@ -220,11 +221,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 25: Password hash store - permissions and readability ❌ 
+### 25: Password hash store - permissions and readability ✅ 
 1. The exact command you ran
    * `ls -l /etc/shadow`
 2. Screenshot of command:
-
+<img width="361" height="60" alt="image" src="https://github.com/user-attachments/assets/d389a9a7-480e-49b5-996a-f7e5da1c2f25" />
 
 3. What the output reveals to an attacker:
    * The output of `ls -l /etc/shadow` shows an attacker the permissions on the password hash file.
@@ -268,11 +269,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 28: SELinux or AppArmor status ❌
+### 28: SELinux or AppArmor status ✅ 
 1. The exact command you ran
    * `sestatus`
 2. Screenshot of command:
-
+<img width="274" height="61" alt="image" src="https://github.com/user-attachments/assets/c6efb1d7-dc60-417e-a37c-cbd9fd1ebb0f" />
 
 3. What the output reveals to an attacker:
    * The output of `sestatus` reveals to an attacker whether mandatory access controls are enforcing, permissive, or off.
@@ -300,11 +301,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 30: Hostname, FQDN, and configured domain membership ❌
+### 30: Hostname, FQDN, and configured domain membership ✅ 
 1. The exact command you ran
    * `hostnamectl`
 2. Screenshot of command:
-
+<img width="407" height="278" alt="image" src="https://github.com/user-attachments/assets/5ea3fb9b-1fc6-40ca-ae93-cfaa6a577116" />
 
 3. What the output reveals to an attacker:
    * The output of `hostnamectl` reveals to an attacker the hostname and OS details.
@@ -316,11 +317,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 31: World-writable files and directories in system locations ❌
+### 31: World-writable files and directories in system locations ✅ 
 1. The exact command you ran
    * `find / -xdev -type f -perm -0002 2>/dev/null`
 2. Screenshot of command:
-
+<img width="322" height="71" alt="image" src="https://github.com/user-attachments/assets/932535c3-ee19-4a20-ace9-4b119813e7e5" />
 
 3. What the output reveals to an attacker:
    * The output of `find / -xdev -type f -perm -0002 2>/dev/null` reveals to an attacker files anyone can write to. 
@@ -332,11 +333,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 32: Files opened by running processes, including deleted-but-still-open files ❌
+### 32: Files opened by running processes, including deleted-but-still-open files ✅ 
 1. The exact command you ran
    * `lsof`
 2. Screenshot of command:
-
+<img width="427" height="188" alt="image" src="https://github.com/user-attachments/assets/1ab4206b-16fe-4d41-b743-d4a231264d1c" />
 
 3. What the output reveals to an attacker:
    * The output of `lsof` reveals to an attacker which files each process has open. 
