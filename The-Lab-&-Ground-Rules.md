@@ -7,7 +7,8 @@
 ```
 curl -fsSL "https://github.com/EasyTier/EasyTier/blob/main/script/install.sh?raw=true" | sudo bash -s install
 ```
-**SCREENSHOT OF COMMAND**
+<img width="668" height="311" alt="image" src="https://github.com/user-attachments/assets/0a498fbc-8dd0-487a-b473-cdaeef4c33cd" />
+
 ***
 
 2. Then stop the current service:
