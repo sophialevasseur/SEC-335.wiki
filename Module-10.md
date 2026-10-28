@@ -1,14 +1,4 @@
 # TOPIC
 
-## Class Activities
-* [-](-)
-* [-](url)
-* [-](url)
-
-## Readings
-* [-](url)
-
 ## Labs & Assignments
-* [text](url)
-* [text](url)
-* [text](url)
+* [Week 10 - Linux Initial Access](url)
