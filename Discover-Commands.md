@@ -60,14 +60,15 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 15: Shell command history left behind by local users ❌ 
+### 15: Shell command history left behind by local users ✅ 
 1. The exact command you ran
-   * `cat ~/.bash_history`
+   * `history`
 2. Screenshot of command:
+<img width="284" height="188" alt="image" src="https://github.com/user-attachments/assets/5b84ffcb-6548-4172-81f5-f9f7a269e483" />
 
 
 3. What the output reveals to an attacker:
-   * The `cat ~/.bash_history` command reveals to an attacker commands previously typed, gathering information like passwords, API keys, host names, and paths typed.
+   * The `history` command reveals to an attacker commands previously typed, gathering information like passwords, API keys, host names, and paths typed.
  
 4. The MITRE ATT&CK technique ID
    * MITRE technique ID: **T1552.003**
@@ -205,10 +206,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 24: SSH keys, authorized_keys files, and SSH client/server configuration ❌
+### 24: SSH keys, authorized_keys files, and SSH client/server configuration ✅ 
 1. The exact command you ran
    * `cat ~/.ssh/authorized_keys`
 2. Screenshot of command:
+<img width="453" height="89" alt="image" src="https://github.com/user-attachments/assets/dfe382ff-76bc-45c4-95f1-b99c679bf68b" />
 
 
 3. What the output reveals to an attacker:
@@ -253,11 +255,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 27: Running containers and container runtime socket permissions ❌
+### 27: Running containers and container runtime socket permissions ✅
 1. The exact command you ran
-   * `docker ps`
+   * `sudo docker ps`
 2. Screenshot of command:
-
+<img width="466" height="72" alt="image" src="https://github.com/user-attachments/assets/b043cb6a-c787-4219-b1ec-911355cd2dc1" />
 
 3. What the output reveals to an attacker:
    * The output of `docker ps` reveals to an attacker running containers and if the docker socket is accessible.
