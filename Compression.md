@@ -21,7 +21,7 @@ vim enumeration_discovery.sh
 ***
 <img width="381" height="187" alt="image" src="https://github.com/user-attachments/assets/7bdda2db-5ec1-4275-89a7-3a02b2335513" />
 
-4. Archiving: 
+4. Create archiving
 ```
 rm -rf /tmp/submit
 mkdir -p /tmp/submit && cp ~/command_output/*.txt /tmp/submit/
@@ -30,7 +30,7 @@ tar -czvf ~/command_output.tar.gz -C /tmp submit
 
 <img width="286" height="200" alt="image" src="https://github.com/user-attachments/assets/797b6f39-3663-4a6e-94a5-ca314e1dd743" />
 
-5. 
+5. Archiving the directory directly
 ```
 tar -czvf ~/command_output.tar.gz -C ~ command_output
 ```
@@ -38,7 +38,7 @@ tar -czvf ~/command_output.tar.gz -C ~ command_output
 <img width="258" height="191" alt="image" src="https://github.com/user-attachments/assets/7ab515c4-50f5-43ae-b74c-134520c0a9c7" />
 
 
-6.
+6. Verifying the archive
 ```
 ls -lh ~/command_output.tar.gz
 tar -tzf ~/command_output.tar.gz | wc -l
