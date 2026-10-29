@@ -291,7 +291,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 1. The exact command you ran
    * `showmount -e localhost`
 2. Screenshot of command:
-
+<img width="209" height="68" alt="image" src="https://github.com/user-attachments/assets/48d85148-ed6a-4bb8-b7c7-4580440f5e54" />
 
 3. What the output reveals to an attacker:
    * The output of `showmount -e localhost` reveals to an attacker which directories the host shares over NFS and to who. 
