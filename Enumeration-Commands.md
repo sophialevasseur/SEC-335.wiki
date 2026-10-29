@@ -158,10 +158,11 @@ What the flags mean:
 
 ***
 
-### 9: Firewall policies❌
+### 9: Firewall policies ✅ 
 1. The exact command you ran
    * `sudo firewall-cmd --list-all`
 2. Screenshot of command:
+<img width="467" height="71" alt="image" src="https://github.com/user-attachments/assets/5ca68751-9d60-4fbb-95fa-c7ad8d8bb987" />
 
 3. What the output reveals to an attacker:
    * The command `sudo firewall-cmd --list-all` reveals to an attacker which ports, services, and rules the host firewall allows or blocks, so they know which traffic will get through and what traffic will look suspicious. 
@@ -206,11 +207,11 @@ What the flags mean:
 
 ***
 
-### 12: System Information ❌
+### 12: System Information ✅ 
 1. The exact command you ran
    * `uname -a`
 2. Screenshot of command:
-<img width="608" height="82" alt="image" src="https://github.com/user-attachments/assets/12a6069b-224e-4196-a4a5-27b127b33d99" />
+<img width="648" height="59" alt="image" src="https://github.com/user-attachments/assets/6f714c83-abaa-4b98-9941-4105d6542c9e" />
 
 3. What the output reveals to an attacker:
    * The output of `uname -a` reveals to attackers the hostname, kernel version, architecture, and OS build, allowing them to look up kernel exploits that work against the version so they can escalate privileges. 
