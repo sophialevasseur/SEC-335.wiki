@@ -239,11 +239,11 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 26: Authentication events and failed login attempts recorded in system logs ❌
+### 26: Authentication events and failed login attempts recorded in system logs ✅ 
 1. The exact command you ran
    * `cat /var/log/auth.log`
 2. Screenshot of command:
-
+<img width="326" height="64" alt="image" src="https://github.com/user-attachments/assets/2aaba3b3-aedb-4044-bc6a-8d8e0997113d" />
 
 3. What the output reveals to an attacker:
    * The output of `cat /var/log/auth.log` reveals to an attacker authentication events and failed logins.
@@ -287,7 +287,7 @@ The 12 commands above are the baseline. Real threat actors enumerating a Linux h
 
 *** 
 
-### 29: Exported NFS / network file shares ❌
+### 29: Exported NFS / network file shares ✅
 1. The exact command you ran
    * `showmount -e localhost`
 2. Screenshot of command:
