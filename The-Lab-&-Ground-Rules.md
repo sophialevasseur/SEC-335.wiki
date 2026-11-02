@@ -13,18 +13,21 @@ curl -fsSL "https://github.com/EasyTier/EasyTier/blob/main/script/install.sh?raw
 
 2. Then stop the current service:
 ```
-sudo systemctl stop easytier@.service
-sudo systemctl disable easytier@.service
+sudo systemctl stop easytier@default
+sudo systemctl disable easytier@default
+sudo systemctl status easytier@default
 ```
-**SCREENSHOT OF COMMAND**
+<img width="949" height="420" alt="image" src="https://github.com/user-attachments/assets/5720f6fe-a311-43ac-9791-47ea393c7291" />
+
 ***
 
 3. Remove it:
 ```
-sudo systemctl remove easytier@.service
-sudo rm -f /etc/systemd/system/easytier@.service
+sudo rm -f /etc/systemd/system/easytier@default
 ```
-**SCREENSHOT OF COMMAND**
+<img width="845" height="307" alt="image" src="https://github.com/user-attachments/assets/5c81112e-af66-426f-918f-1aaf8f6739c5" />
+
+
 ***
  
 4. Download your respective service file from https://tinyurl.com/vk3daf49.
