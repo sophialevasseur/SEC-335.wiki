@@ -2,16 +2,16 @@
 ## Weekly Topics
 | Week | Topic | Link |
 | - | - |  - |
-| 0️⃣1️⃣ |  | [Mod 1](https://github.com/sophialevasseur/SEC-335/wiki/Module-1)
-| 0️⃣2️⃣ | | [Mod 2](https://github.com/sophialevasseur/SEC-335/wiki/Module-2) |
-| 0️⃣3️⃣ |  | [Mod 3](https://github.com/sophialevasseur/SEC-335/wiki/Module-3) |
-| 0️⃣4️⃣  | - | [Mod 4](https://github.com/sophialevasseur/SEC-335/wiki/Module-4) |
-| 0️⃣5️⃣  | - | [Mod 5](https://github.com/sophialevasseur/SEC-335/wiki/Module-5) |
-| 0️⃣6️⃣  | - | [Mod 6](https://github.com/sophialevasseur/SEC-335/wiki/Module-6) |
-| 0️⃣7️⃣  | - | [Mod 7](https://github.com/sophialevasseur/SEC-335/wiki/Module-7) |
-| 0️⃣8️⃣  | - | [Mod 8](https://github.com/sophialevasseur/SEC-335/wiki/Module-8) |
-| 0️⃣9️⃣  | - | [Mod 9](https://github.com/sophialevasseur/SEC-335/wiki/Module-9) |
-| 1️⃣0️⃣  | - | [Mod 10](https://github.com/sophialevasseur/SEC-335/wiki/Module-10) |
+| 0️⃣1️⃣ | Windows | [Mod 1](https://github.com/sophialevasseur/SEC-335/wiki/Module-1)
+| 0️⃣2️⃣ | Windows | [Mod 2](https://github.com/sophialevasseur/SEC-335/wiki/Module-2) |
+| 0️⃣3️⃣ | Windows | [Mod 3](https://github.com/sophialevasseur/SEC-335/wiki/Module-3) |
+| 0️⃣4️⃣  | Windows | [Mod 4](https://github.com/sophialevasseur/SEC-335/wiki/Module-4) |
+| 0️⃣5️⃣  | Windows | [Mod 5](https://github.com/sophialevasseur/SEC-335/wiki/Module-5) |
+| 0️⃣6️⃣  | Windows | [Mod 6](https://github.com/sophialevasseur/SEC-335/wiki/Module-6) |
+| 0️⃣7️⃣  | Linux | [Mod 7](https://github.com/sophialevasseur/SEC-335/wiki/Module-7) |
+| 0️⃣8️⃣  | Linux | [Mod 8](https://github.com/sophialevasseur/SEC-335/wiki/Module-8) |
+| 0️⃣9️⃣  | Linux | [Mod 9](https://github.com/sophialevasseur/SEC-335/wiki/Module-9) |
+| 1️⃣0️⃣  | Linux | [Mod 10](https://github.com/sophialevasseur/SEC-335/wiki/Module-10) |
 | 1️⃣1️⃣ | - | [Mod 11](https://github.com/sophialevasseur/SEC-335/wiki/Module-11) |
 | 1️⃣2️⃣ | - | [Mod 12](https://github.com/sophialevasseur/SEC-335/wiki/Module-12) |
 | 1️⃣3️⃣  | - | [Mod 13](https://github.com/sophialevasseur/SEC-335/wiki/Module-13) |
