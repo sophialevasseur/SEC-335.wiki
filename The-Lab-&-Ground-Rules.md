@@ -31,12 +31,17 @@ sudo rm -f /etc/systemd/system/easytier@default
 ***
  
 4. Download your respective service file from https://tinyurl.com/vk3daf49.
+<img width="569" height="184" alt="image" src="https://github.com/user-attachments/assets/cd6b017b-4da5-406d-afad-aadcd3185937" />
+
+***
 
 5. Then copy it to your systemd folder (replace with your filename):
 ```
 sudo cp sophia-levasseur-easytier.service /etc/systemd/system/easytier.service
 ```
-**SCREENSHOT OF COMMAND**
+
+<img width="688" height="114" alt="image" src="https://github.com/user-attachments/assets/dd42b1db-1d0f-4783-bccf-3d0e0eb1274a" />
+
 ***
  
 <img width="778" height="111" alt="image" src="https://github.com/user-attachments/assets/93e92137-ff5a-4b47-b92a-6c6b07f2d8c5" />
@@ -46,7 +51,8 @@ sudo cp sophia-levasseur-easytier.service /etc/systemd/system/easytier.service
 ```
 sudo systemctl daemon-reload
 ```
-**SCREENSHOT OF COMMAND**
+<img width="592" height="84" alt="image" src="https://github.com/user-attachments/assets/7c0e4566-6d49-48d0-8e48-21a5a20a2e5e" />
+
 ***
  
 6. Enable and start the service:
@@ -54,21 +60,25 @@ sudo systemctl daemon-reload
 sudo systemctl enable easytier.service
 sudo systemctl start easytier.service
 ```
-**SCREENSHOT OF COMMAND**
+<img width="893" height="171" alt="image" src="https://github.com/user-attachments/assets/40f23080-256f-485f-8613-9052d0410e95" />
+
 ***
  
 7. Check that it is running:
 ```
 sudo systemctl status easytier.service
 ```
-**SCREENSHOT OF COMMAND**
+
+<img width="1268" height="394" alt="image" src="https://github.com/user-attachments/assets/7d05b46c-94e5-4d1c-a49d-e8769a214ee1" />
+
 ***
  
 8. You should see three peers:
 ```
 sudo easytier-cli peer
 ```
-**SCREENSHOT OF COMMAND**
+<img width="1034" height="190" alt="image" src="https://github.com/user-attachments/assets/cd72ac21-ae96-4d05-9d59-da3167dcfa94" />
+
 ***
  
 <img width="789" height="143" alt="image" src="https://github.com/user-attachments/assets/c233c85f-ca2e-4315-974f-22191d8716b9" />
@@ -77,9 +87,19 @@ sudo easytier-cli peer
 ```
 ps -ef |grep sshd
 ```
-**SCREENSHOT OF COMMAND**
+<img width="890" height="89" alt="image" src="https://github.com/user-attachments/assets/4591cd1a-8d2b-4a0a-bdc4-f0068c70274c" />
+
 ***
  
+9.5 If sshd is not enabled run the following commands for step 9 to work: 
+```
+sudo apt update
+sudo apt install openssh-server
+sudo systemctl enable ssh
+sudo systemctl start ssh
+```
+<img width="933" height="216" alt="image" src="https://github.com/user-attachments/assets/29b54d94-e313-4b12-95e8-7d2c26cb5b12" />
+
 ### Accounts on every container
 The same 10 course accounts exist on all 25 containers. Seven are standard users: bthomas, llyons, bcarver, zschultz, pgreen, ldekula, and ggeorge. Three can run sudo: tcarpenter, rnovelli, and nkatz. Everyone shares one password, ChamplainPickles1, and all 10 accounts belong to the lab group.
 
