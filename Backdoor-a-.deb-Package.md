@@ -9,6 +9,8 @@ Any .deb will do. This walkthrough uses Wave Terminal, waveterm-linux-amd64-0.14
 # Obtain a legitimate .deb
 <img width="786" height="199" alt="image" src="https://github.com/user-attachments/assets/78fec168-b563-4e43-bb79-27e25f5751da" />
 
+1. Download waveterm on champuser vm: 
+<img width="627" height="216" alt="image" src="https://github.com/user-attachments/assets/3f887b0b-1a75-4b60-b5a1-664366710eae" />
 
 # Unpack the package
 dpkg-deb -R extracts a package into a plain directory tree with two parts. The DEBIAN/ directory holds the control files and maintainer scripts. Everything else (usr/, opt/, and so on) is the filesystem payload that installs onto the machine.
@@ -23,6 +25,8 @@ cd DEBIAN/
 ls
 ```
 
+<img width="629" height="274" alt="image" src="https://github.com/user-attachments/assets/51d7a70d-6c14-4781-b0b3-886cda8cf2cd" />
+
 # Edit the postinst script
 Open postinst in Your Text Editor of Choice and append your payload line at the end of the file. The script runs as root during installation, so the line inherits root. It also has to stay silent while it runs. The next section gives you the exact line and explains why each piece is shaped the way it is.
 
@@ -33,6 +37,7 @@ Open postinst in Your Text Editor of Choice and append your payload line at the 
 nano postinst
 
 ```
+
 
 # Keep the payload silent
 <img width="791" height="151" alt="image" src="https://github.com/user-attachments/assets/0290d024-bbf2-448b-a0da-74a6587fbfc1" />
