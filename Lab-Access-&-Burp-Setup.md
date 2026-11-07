@@ -35,7 +35,7 @@ Not just HTTP 500. Compare response status, length and content between normal an
 
 ***
 
-### 1.3 Test authentication and session handling
+# 1.3 Test authentication and session handling
 
 1. Try to log in with SQL injection payloads (see [§2.3](https://github.com/sophialevasseur/SEC-335/wiki/Lab-Access-%26-Burp-Setup/_edit#lesson-5)) on every login form you find: customer login, staff login, password reset, API basic auth.
 
