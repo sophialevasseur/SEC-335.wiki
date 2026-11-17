@@ -10,6 +10,7 @@ http://192.168.77.80/install-notes.txt
 http://192.168.77.80/uploads/
 http://192.168.77.80/nonexistent-page          (how do errors look?)
 ```
+<img width="363" height="232" alt="image" src="https://github.com/user-attachments/assets/d67f0bed-0773-4da1-aa49-80660be30dd0" />
 
 ***
 
