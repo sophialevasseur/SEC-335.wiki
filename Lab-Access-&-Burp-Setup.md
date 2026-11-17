@@ -92,6 +92,32 @@ Then find where the file lands (the response usually tells you, e.g. "Document u
 Finding → confirming → exploiting → documenting is iterative. Every shell, cookie or dump you obtain is a new vantage point: log in as the new identity and go back to [§1.1](https://github.com/sophialevasseur/SEC-335/wiki/Lab-Access-%26-Burp-Setup/_edit#lesson-2). That is how a single parameter leads to full compromise.
 
 
+*** 
+
+# BURP SUITE SETUP
+
+1. Search burpsuite in the kali menu, make a temporary project in memory, and click next, start. 
+<img width="697" height="546" alt="image" src="https://github.com/user-attachments/assets/042b8232-6ef2-42f6-ad68-55cc66b0907d" />
+
+***
+
+2. Then open up a Firefox browser, in the address bar search in about:preferences -> network settings -> Manual Proxy -> configuration -> HTTP Proxy Set ip and port to 127.0.0.1:8080 use this also for HTTPS
+
+<img width="585" height="409" alt="image" src="https://github.com/user-attachments/assets/8e4eece5-49a5-402f-95da-f56ce19eabcd" />
+
+*** 
+
+3. 
+
+<img width="957" height="595" alt="image" src="https://github.com/user-attachments/assets/4b82b2fb-8762-468f-899f-ea822e52893a" />
+
+
+
+
+
+
+
+
 
 
 
