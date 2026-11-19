@@ -47,5 +47,14 @@ Delete/move the file outside the web root, disable Options Indexes, return gener
 # Journal checkpoint
 Paste the full contents of install-notes.txt and the robots.txt disallow list into your journal. Those credentials give you shortcuts around harder work later, and knowing what the site leaks changes the cost of every step that follows.
 
+robots.txt: 
+<img width="976" height="408" alt="image" src="https://github.com/user-attachments/assets/a103edfb-9309-4963-a54a-2bb3938dee2e" />
+
+***
+install-notes.txt:
+<img width="975" height="591" alt="image" src="https://github.com/user-attachments/assets/5ebe3865-b905-42d4-8121-0e2515de5871" />
+
+<img width="473" height="260" alt="image" src="https://github.com/user-attachments/assets/9ef7b232-ec4f-4028-a1c2-b40ab82eafe5" />
+
 
 
