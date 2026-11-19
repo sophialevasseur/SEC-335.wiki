@@ -44,7 +44,8 @@ http://192.168.77.80/quick/check?connection=1" --batch \ --technique=B --dbms=my
 <img width="754" height="278" alt="image" src="https://github.com/user-attachments/assets/8b4528a5-fad9-48a0-b168-00b6f05e48a5" />
 
 
-
+***
+<img width="525" height="155" alt="image" src="https://github.com/user-attachments/assets/99cd4adf-bb7f-480a-ad50-60de2b298e17" />
 
 
 
