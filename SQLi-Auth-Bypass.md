@@ -1,58 +1,43 @@
 ## [Main Doc](https://github.com/sophialevasseur/SEC-335/wiki/Week-11-%E2%80%90-Pentesting-Web-Applications)
 
-# Probe
-1. Log in (if necessary repeat the [§2.3](https://github.com/sophialevasseur/SEC-335/wiki/SQLi-Auth-Bypass/_edit#lesson-5) bypass), open My Account, change something trivial (e.g. append 2 to your address) and click submit. You land back on My Dashboard with "Account details updated successfully."
+# Goal: log in as a staff user without knowing their password, using a SQL injection in the login
 
-2. Now look at the address bar: it shows just /home. Your data never appears in it, and that is the first clue. The form answered with a redirect (HTTP 302), so the URL that carried your data was on screen for only a fraction of a second. Never judge a request by the address bar alone.
+### 1. Open http://192.168.77.80/login (nav: Login). The form has E-Mail Address (a plain text box), Password, a Remember Me checkbox and a Login button. Type a single quote into the Email field and anything into Password:
 
-3. To see what was actually sent, open dev tools (F12) → Network tab and click submit again. Click the update row in the list. The request line reads:
-```
-HTTP
-GET /home/profile/update?id=1&name=Marcus+Holloway&email=m.holloway%40electra.lab&address=...&password=
-```
+<img width="707" height="559" alt="image" src="https://github.com/user-attachments/assets/de7f96be-d8b2-4d04-a73c-49ca2fffeb5d" />
 
-A GET request, every parameter (including the record id) in the query string. (Burp's Proxy history records the same request if you prefer working there.)
 
-4. Right-click the form → Inspect to see where the id comes from: a hidden field <input type="hidden" name="id" value="1"> with your numeric user id. The server trusts it blindly.
+***
+<img width="803" height="525" alt="image" src="https://github.com/user-attachments/assets/9b3f8246-81fe-427f-a2e7-7b972a6681e0" />
 
-5. Change the id to another number (try 3) and change address to something obvious like HACKED-BY-<you>. Either paste the edited URL straight into the address bar (issuing a GET directly is exactly what the form did), or edit it in Burp Repeater and press Send.
 
-6. Did anything change for another customer? Verify by logging in as that customer (the SQLi bypass with ' OR email='d.okafor@electra.lab'#) and opening their My Account.
+
+### 2. Fill in the login form (this is not a URL trick; you just type into the box):
+
+<img width="776" height="426" alt="image" src="https://github.com/user-attachments/assets/fdc95161-0ff8-4c55-8c2e-8f92483113b0" />
+
+***
+
+<img width="826" height="540" alt="image" src="https://github.com/user-attachments/assets/bee3e7f3-4889-497f-b08a-2d1cdd88103a" />
+
+### 3. Logout and go to http://192.168.77.80/login
+* username: ' OR email='g.lindqvist@electra.lab'#
+* password: anything
+
+<img width="879" height="422" alt="image" src="https://github.com/user-attachments/assets/245c8ece-0eee-4760-85da-7f1d69f5d6e6" />
 
 
 ***
 
-# Exploit
 
-```
-TEXT
-http://192.168.77.80/home/profile/update?id=3&name=Daniel%20Okafor&email=d.okafor@electra.lab&address=1%20Attacker%20Way&password=pwned123
-```
-You just edited customer 3's account. With password set, you can now log in as them with the normal login form. Full account takeover. Try changing the email too and observe the uniqueness constraint and its database error: errors leak schema details.
-
-Note the compounding design flaw: this is a state change over GET with no CSRF token. It can be triggered cross-site with a simple <img src="http://192.168.77.80/home/profile/update?id=3&address=..."> embedded in any page the victim visits. That is a drive-by attack when any customer visits an attacker's page ([§4.5](https://github.com/sophialevasseur/SEC-335/wiki/SQLi-Auth-Bypass/_edit#lesson-18)).
-
+### 4. Logout and go to http://192.168.77.80/admin/login
+* username: ' OR '1'='1'# 
+* password: anything
+<img width="1041" height="672" alt="image" src="https://github.com/user-attachments/assets/0e6d9c61-cb9c-4de5-a55a-b964ba3abd7f" />
 
 ***
 
-# Explanation
-Two bugs: 
-1. authorization: 
-   * the record to update must come from Auth::user(), not from client input
-2. Transport: 
-   * writes over GET, no CSRF protection.
-
-*** 
-
-# Fix
-Derive the record from the authenticated session, use POST/PUT with CSRF tokens for writes, re-authorize on the server for every object access.
-
-
-
-
-
-
-
-
-
+# Submission: 
+1. Screenshots of the customer dashboard as Marcus Holloway and the staff Billing Console after the bypass (no password used).
+<img width="1198" height="607" alt="image" src="https://github.com/user-attachments/assets/468d9b5d-487c-4396-bff9-217fdf7c2f6e" />
 
