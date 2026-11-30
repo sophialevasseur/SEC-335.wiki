@@ -12,8 +12,8 @@
 | 0️⃣8️⃣  | Linux | [Mod 8](https://github.com/sophialevasseur/SEC-335/wiki/Module-8) |
 | 0️⃣9️⃣  | Linux | [Mod 9](https://github.com/sophialevasseur/SEC-335/wiki/Module-9) |
 | 1️⃣0️⃣  | Linux | [Mod 10](https://github.com/sophialevasseur/SEC-335/wiki/Module-10) |
-| 1️⃣1️⃣ | - | [Mod 11](https://github.com/sophialevasseur/SEC-335/wiki/Module-11) |
-| 1️⃣2️⃣ | - | [Mod 12](https://github.com/sophialevasseur/SEC-335/wiki/Module-12) |
-| 1️⃣3️⃣  | - | [Mod 13](https://github.com/sophialevasseur/SEC-335/wiki/Module-13) |
+| 1️⃣1️⃣ | Linux | [Mod 11](https://github.com/sophialevasseur/SEC-335/wiki/Module-11) |
+| 1️⃣2️⃣ | Linux | [Mod 12](https://github.com/sophialevasseur/SEC-335/wiki/Module-12) |
+| 1️⃣3️⃣  | Windows | [Mod 13](https://github.com/sophialevasseur/SEC-335/wiki/Module-13) |
 | 1️⃣4️⃣  | - | [Mod 14](https://github.com/sophialevasseur/SEC-335/wiki/Module-14) |
 | 1️⃣5️⃣  | - | [Mod 15](https://github.com/sophialevasseur/SEC-335/wiki/Module-15) |
