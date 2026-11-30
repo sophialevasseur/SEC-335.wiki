@@ -9,7 +9,7 @@
 | ws08-dc | 192.168.77.53 | Domain Controller (Server 2025 Core): AD DS + DNS + KDC. Holds every account's keys. | 
 
 
-# TASK 1: Lab Access & Tool Check
+# TASK 1 Submission: Lab Access & Tool Check
 ### Submit probe output showing 88/389/445 reachable and your mesh IP, plus your hand-drawn map.
 
 
