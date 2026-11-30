@@ -1,14 +1,4 @@
 # TOPIC
 
-## Class Activities
-* [-](-)
-* [-](url)
-* [-](url)
-
-## Readings
-* [-](url)
-
 ## Labs & Assignments
-* [text](url)
-* [text](url)
-* [text](url)
+* [Week 13 - Attacking AD](https://github.com/sophialevasseur/SEC-335/wiki/Attacking-AD)
