@@ -1,14 +1,4 @@
-# TOPIC
-
-## Class Activities
-* [-](-)
-* [-](url)
-* [-](url)
-
-## Readings
-* [-](url)
+# Web Pen Testing
 
 ## Labs & Assignments
-* [text](url)
-* [text](url)
-* [text](url)
+* [Week 12 - Web Pentesting](https://github.com/sophialevasseur/SEC-335/wiki/Week-12-%E2%80%90-Web-Pentesting)
