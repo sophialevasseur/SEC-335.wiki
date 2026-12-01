@@ -72,10 +72,6 @@ ip -br addr
 
 *** 
 
-# TASK 1: Lab Access & Tool Check
-### Submit probe output showing 88/389/445 reachable and your mesh IP, plus your hand-drawn map.
-
-
 
 
 
